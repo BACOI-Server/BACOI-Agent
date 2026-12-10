@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://bacoi-server.github.io/BACOI-Agent/?lang=ko</loc><changefreq>weekly</changefreq><xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/BACOI-Agent/?lang=ko"/></url>
+  <url><loc>https://bacoi-server.github.io/BACOI-Agent/?lang=en</loc><changefreq>weekly</changefreq><xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/BACOI-Agent/?lang=en"/></url>
+  <url><loc>https://bacoi-server.github.io/BACOI-Agent/?lang=ja</loc><changefreq>weekly</changefreq><xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/BACOI-Agent/?lang=ja"/></url>
+  <url><loc>https://bacoi-server.github.io/BACOI-Agent/?lang=es</loc><changefreq>weekly</changefreq><xhtml:link rel="alternate" hreflang="es" href="https://bacoi-server.github.io/BACOI-Agent/?lang=es"/></url>
+</urlset>
