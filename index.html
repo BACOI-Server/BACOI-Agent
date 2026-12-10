@@ -68,7 +68,7 @@ header{position:sticky;top:0;z-index:40;backdrop-filter:blur(10px);
 .nav nav::-webkit-scrollbar{display:none}
 .nav nav a{color:var(--muted);white-space:nowrap}
 .nav nav a:hover{color:var(--ink)}
-.langswitch{display:flex;gap:3px;margin-left:auto;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(255,255,255,.02);flex:0 0 auto}
+.langswitch{display:flex;gap:3px;margin-left:10px;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(255,255,255,.02);flex:0 0 auto}
 .langswitch button{font:inherit;font-size:11.5px;letter-spacing:.06em;color:var(--muted);background:transparent;
   border:0;border-radius:999px;padding:4px 9px;cursor:pointer;white-space:nowrap}
 .langswitch button:hover{color:var(--ink)}
@@ -76,14 +76,14 @@ header{position:sticky;top:0;z-index:40;backdrop-filter:blur(10px);
 @media(max-width:700px){
   .nav{flex-wrap:wrap;gap:8px 12px;padding:10px 16px}
   .brand{order:1;font-size:14px}
-  .langswitch{order:2}
+  .langswitch{order:2;margin-left:auto}
   .nav nav{order:3;flex-basis:100%;margin-left:0;gap:14px}
 }
 
 .hero{max-width:1080px;margin:0 auto;padding:40px 20px 28px;display:grid;gap:32px}
 @media(min-width:820px){.hero{grid-template-columns:340px 1fr;align-items:center;padding:66px 20px 50px;gap:54px}}
 .cover-wrap{position:relative;max-width:320px;margin:0 auto}
-.cover{width:100%;border-radius:6px;box-shadow:0 30px 60px -20px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.06);
+.cover{width:100%;height:auto;border-radius:6px;box-shadow:0 30px 60px -20px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.06);
   aspect-ratio:2/3;object-fit:cover}
 .badge{position:absolute;top:10px;left:10px;background:rgba(10,11,13,.78);border:1px solid rgba(201,168,106,.5);
   color:var(--gold);font-size:11px;letter-spacing:.1em;padding:5px 9px;border-radius:3px;backdrop-filter:blur(4px)}
@@ -337,18 +337,18 @@ footer .sp{margin-left:auto}
 <header>
   <div class="nav">
     <a class="brand" href="#top-ko">기억을 맡기는 집<span> · </span>바코이</a>
-    <div class="langswitch" role="group" aria-label="언어 선택">
-      <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
-      <button type="button" data-lang="es" aria-pressed="false">ES</button>
-    </div>
     <nav aria-label="주요 섹션">
       <a href="#about-ko">소개</a>
       <a href="#world-ko">세계관</a>
       <a href="#chapter-ko">1장 읽기</a>
       <a href="#next-ko">다음 화</a>
     </nav>
+    <div class="langswitch" role="group" aria-label="언어 선택">
+      <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
   </div>
 </header>
 
@@ -593,18 +593,18 @@ footer .sp{margin-left:auto}
 <header>
   <div class="nav">
     <a class="brand" href="#top-en">The House That Pawns Memories<span> · </span>BACOI</a>
-    <div class="langswitch" role="group" aria-label="언어 선택">
-      <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
-      <button type="button" data-lang="en" aria-pressed="true">EN</button>
-      <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
-      <button type="button" data-lang="es" aria-pressed="false">ES</button>
-    </div>
     <nav aria-label="Main sections">
       <a href="#about-en">Story</a>
       <a href="#world-en">The rules</a>
       <a href="#chapter-en">Read Ch.1</a>
       <a href="#next-en">Next</a>
     </nav>
+    <div class="langswitch" role="group" aria-label="언어 선택">
+      <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
   </div>
 </header>
 
@@ -858,18 +858,18 @@ footer .sp{margin-left:auto}
 <header>
   <div class="nav">
     <a class="brand" href="#top-ja">記憶を預ける家<span> · </span>BACOI</a>
-    <div class="langswitch" role="group" aria-label="언어 선택">
-      <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      <button type="button" data-lang="ja" aria-pressed="true">日本語</button>
-      <button type="button" data-lang="es" aria-pressed="false">ES</button>
-    </div>
     <nav aria-label="主要セクション">
       <a href="#about-ja">あらすじ</a>
       <a href="#world-ja">世界の掟</a>
       <a href="#chapter-ja">第1章を読む</a>
       <a href="#next-ja">次章</a>
     </nav>
+    <div class="langswitch" role="group" aria-label="언어 선택">
+      <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
   </div>
 </header>
 
@@ -1123,18 +1123,18 @@ footer .sp{margin-left:auto}
 <header>
   <div class="nav">
     <a class="brand" href="#top-es">La casa donde se empeñan recuerdos<span> · </span>BACOI</a>
-    <div class="langswitch" role="group" aria-label="언어 선택">
-      <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
-      <button type="button" data-lang="es" aria-pressed="true">ES</button>
-    </div>
     <nav aria-label="Secciones principales">
       <a href="#about-es">La historia</a>
       <a href="#world-es">Las reglas</a>
       <a href="#chapter-es">Leer cap. 1</a>
       <a href="#next-es">Siguiente</a>
     </nav>
+    <div class="langswitch" role="group" aria-label="언어 선택">
+      <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+    </div>
   </div>
 </header>
 
