@@ -1,7 +1,7 @@
 # 《기억을 맡기는 집》 · The House That Pawns Memories
 
 **바코이 (BACOI)** — 한국 심리 미스터리 장편소설, 전 10장.
-A Korean psychological mystery in ten chapters. **Chapter 1 is free in four languages.**
+A Korean psychological mystery in ten chapters. **Chapters 1–3 are free in four languages.**
 
 > 잊는 동안, 이자는 쌓인다.
 > While you forget, the interest grows.
@@ -12,6 +12,8 @@ A Korean psychological mystery in ten chapters. **Chapter 1 is free in four lang
   The page detects your browser language and switches with the KR / EN / 日本語 / ES buttons.
 
 ## Free sample EPUB (Chapter 1)
+
+> The web hub now carries Chapters 1–3 in KR · EN · JA · ES. EPUB files below cover Chapter 1 only; EPUB for Chapters 2–3 follows the serial release.
 
 | Language | File | Title |
 |---|---|---|
@@ -25,7 +27,7 @@ EPUB 3.0, cover + illustrations + embedded serif font, 102 paragraphs each, free
 ## Rights
 
 Text and images © 2026 BACOI. All rights reserved.
-Chapter 1 may be read and shared free of charge in its complete, unaltered form.
+Chapters 1–3 may be read and shared free of charge in their complete, unaltered form.
 No commercial redistribution, translation, or derivative use without permission.
 
 This is a work of fiction. All characters, institutions and events are invented.
