@@ -17,7 +17,8 @@
       freeTitle: '항목별 0원 대체',
       overlap: function (n) { return '범용 챗봇을 ' + n + '개 결제하고 있습니다. 같은 일을 하는 도구가 겹치면 한도만 나눠 쓰게 됩니다 — 하나를 고르고 나머지는 무료로 바꿔 보세요.'; },
       copied: '복사됨 ✓', copy: '결과 복사', copyFail: '복사 실패 — 직접 선택해 주세요',
-      custom: '직접 입력'
+      custom: '직접 입력',
+      keepEmpty: '구독을 체크하면 여기에 표시됩니다'
     },
     en: {
       perMonth: 'mo',
@@ -29,7 +30,8 @@
       freeTitle: 'Free alternative for each',
       overlap: function (n) { return 'You pay for ' + n + ' general chatbots. Tools that do the same job just split your limits — pick one and move the rest to free tiers.'; },
       copied: 'Copied ✓', copy: 'Copy result', copyFail: 'Copy failed — select it manually',
-      custom: 'Custom'
+      custom: 'Custom',
+      keepEmpty: 'Tick a subscription to see it here'
     }
   }[LANG];
 
@@ -100,6 +102,12 @@
         o.textContent = T.keepOption(x.name, core.money(core.monthlyOf(x, r)));
         els.keep.appendChild(o);
       });
+      if (!list.length) {
+        var empty = document.createElement('option');
+        empty.value = '';
+        empty.textContent = T.keepEmpty;
+        els.keep.appendChild(empty);
+      }
       if (lastKeep) { els.keep.value = lastKeep; }
       else if (els.keep.options.length) {
         /* default: most expensive */
@@ -213,17 +221,18 @@
     });
   });
 
+  var form = $('#calc-form');
+  if (form) { form.addEventListener('submit', function (e) { e.preventDefault(); render(); }); }
+
   var reset = $('#calc-reset');
   if (reset) {
     reset.addEventListener('click', function () {
+      if (form) { form.reset(); }
       $$('.svc input[type="checkbox"]').forEach(function (b) { b.checked = false; });
       lastKeep = null;
       render();
     });
   }
-
-  var form = $('#calc-form');
-  if (form) { form.addEventListener('submit', function (e) { e.preventDefault(); render(); }); }
 
   render();
 })();

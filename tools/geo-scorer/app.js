@@ -221,19 +221,20 @@
     });
   });
 
+  var form = $('#geo-form');
+  if (form) {
+    form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  }
+
   var reset = $('#reset-btn');
   if (reset) {
     reset.addEventListener('click', function () {
+      if (form) { form.reset(); }
       $$('input[type="checkbox"][data-id]').forEach(function (b) { b.checked = false; });
       started = false;
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
-  }
-
-  var form = $('#geo-form');
-  if (form) {
-    form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
   }
 
   render();

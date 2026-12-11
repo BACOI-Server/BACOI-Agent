@@ -159,22 +159,24 @@
     if (!trim(input.hours)) { out.push('OPENING_HOURS'); }
     if (!trim(input.website)) { out.push('WEBSITE_URL'); }
     if (!trim(input.region)) { out.push('CITY'); }
+    if (input.lang === 'en') { out.push('COUNTRY_CODE', 'CURRENCY_CODE'); }
     return out;
   }
 
   function description(input, lang) {
     var t = typeInfo(input.type);
-    var name = trim(input.name), region = trim(input.region);
+    var name = trim(input.name) || '{{BUSINESS_NAME}}';
+    var region = trim(input.region);
     if (lang === 'en') {
-      return (name || 'This business') + ' is a ' + t.en + (region ? ' in ' + region : '') + '.';
+      return name + ' is a ' + t.en + (region ? ' in ' + region : '') + '.';
     }
-    if (!region) { return (name ? name + josa(name, '은', '는') + ' ' : '') + t.ko + '입니다.'; }
-    return (name ? name + josa(name, '은', '는') + ' ' : '') + region + '의 ' + t.ko + '입니다.';
+    return name + josa(name, '은', '는') + ' ' + (region ? region + '의 ' : '') + t.ko + '입니다.';
   }
 
   /* Returns a plain JS object; the caller pretty-prints it. */
   function jsonld(input) {
     var lang = (input && input.lang === 'en') ? 'en' : 'ko';
+    var isEn = lang === 'en';
     var t = typeInfo(input.type);
     var website = trim(input.website);
     return {
@@ -189,10 +191,10 @@
         '@type': 'PostalAddress',
         'streetAddress': trim(input.address) || '{{STREET_ADDRESS}}',
         'addressLocality': trim(input.region) || '{{CITY}}',
-        'addressCountry': 'KR'
+        'addressCountry': isEn ? '{{COUNTRY_CODE}}' : 'KR'
       },
       'openingHours': trim(input.hours) || '{{OPENING_HOURS}}',
-      'currenciesAccepted': 'KRW'
+      'currenciesAccepted': isEn ? '{{CURRENCY_CODE}}' : 'KRW'
     };
   }
 
