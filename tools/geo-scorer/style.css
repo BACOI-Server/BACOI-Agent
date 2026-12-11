@@ -100,3 +100,8 @@ footer a{color:var(--ink-soft)}
 .skip{position:absolute;left:-9999px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media print{header.top,.result-col .card,.cta{display:none}}
+
+/* idle state: the placeholder dash and empty bar should read as "not scored yet" */
+#result-panel[data-idle] .score-num{color:#d9d3c4}
+#result-panel[data-idle] .score-of{color:#c9c4b6}
+#result-panel[data-idle] .bar i{background:#e6dfcf}
