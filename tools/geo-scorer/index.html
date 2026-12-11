@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI 검색(GEO) 60초 점수 진단기 — 우리 가게는 AI에게 몇 점일까 | 바코이</title>
+<meta name="description" content="매장 정보 10개만 체크하면 100점 만점 GEO 점수, 취약 Top 3, 그리고 바로 붙여넣을 수 있는 JSON-LD · llms.txt 초안을 무료로 만들어 줍니다. 회원가입·결제·서버 전송 없이 브라우저 안에서만 계산합니다."/>
+<meta name="keywords" content="GEO 점수, AI 검색 최적화, 생성엔진최적화, AEO, 챗GPT 가게 추천, 소상공인 AI 마케팅, JSON-LD 생성기, llms.txt 생성기, 무료 진단, local SEO, AI search visibility, generative engine optimization"/>
+<meta name="author" content="BACOI"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/"/>
+<link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/"/>
+<link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/"/>
+<link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="AI 검색(GEO) 60초 점수 진단기 — 무료"/>
+<meta property="og:description" content="10개 항목 체크로 100점 만점 GEO 점수 + 취약 Top 3 + JSON-LD·llms.txt 초안까지. 브라우저 안에서 무료로."/>
+<meta property="og:url" content="https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/"/>
+<meta property="og:locale" content="ko_KR"/>
+<meta property="og:site_name" content="BACOI"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2314161a'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%23c9a86a' font-family='serif'%3EB%3C/text%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../">BACOI · 바코이</a>
+    <nav>
+      <a class="on" href="./">GEO 점수 진단기</a>
+      <a href="../ai-cost-calculator/">AI 구독료 계산기</a>
+      <a href="../../guide/">무료 가이드</a>
+      <span class="lang"><a class="on" href="./">한국어</a><a href="en/" lang="en">English</a></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>우리 가게는 AI에게 몇 점일까<br/>— 60초 GEO 점수 진단</h1>
+    <p class="sub">매장 정보 10개만 체크하세요. 100점 만점 점수와 <b>먼저 고칠 3가지</b>, 그리고 오늘 홈페이지에 그대로 붙여넣을 수 있는 <b>JSON-LD 구조화 데이터</b>와 <b>llms.txt 초안</b>이 이 화면에서 바로 만들어집니다.</p>
+    <div class="badges">
+      <span class="badge"><b>무료</b> · 회원가입 없음</span>
+      <span class="badge"><b>서버 전송 0</b> · 브라우저 안에서만 계산</span>
+      <span class="badge">JSON-LD 직복사</span>
+      <span class="badge">llms.txt 직복사</span>
+    </div>
+  </div>
+
+  <form class="grid" id="geo-form" autocomplete="off">
+
+    <!-- ───────────── 입력 + 점검 ───────────── -->
+    <div>
+      <section class="card">
+        <h2>1. 가게 정보</h2>
+        <p class="hint">이름과 업종만 넣어도 됩니다. 나머지는 비워 두면 코드에 <b>{{ }}</b> 자리표시자로 나오고, 그 자리를 채우면 됩니다.</p>
+        <div class="field">
+          <label for="biz-name">매장명 · 서비스명</label>
+          <input id="biz-name" name="name" type="text" placeholder="예: 이오대게 하저점" maxlength="80"/>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="biz-type">업종 <span>(JSON-LD 유형 결정)</span></label>
+            <select id="biz-type" name="type">
+              <option value="restaurant" selected>음식점·식당 (Restaurant)</option>
+              <option value="cafe">카페·베이커리 (CafeOrCoffeeShop)</option>
+              <option value="lodging">숙박업 (LodgingBusiness)</option>
+              <option value="beauty">미용·네일·피부관리 (BeautySalon)</option>
+              <option value="clinic">병원·의원·한의원 (MedicalClinic)</option>
+              <option value="retail">소매·판매 매장 (Store)</option>
+              <option value="pro">전문 서비스 (ProfessionalService)</option>
+              <option value="other">기타 (LocalBusiness)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="biz-region">지역 <span>(시·군·구·동)</span></label>
+            <input id="biz-region" name="region" type="text" placeholder="예: 경북 영덕군 강구면" maxlength="60"/>
+          </div>
+        </div>
+        <div class="field">
+          <label for="biz-address">주소 <span>(도로명·번지·층)</span></label>
+          <input id="biz-address" name="address" type="text" placeholder="예: 경북 영덕군 강구면 하저길 12, 1층" maxlength="120"/>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="biz-phone">전화</label>
+            <input id="biz-phone" name="phone" type="tel" placeholder="예: 054-000-0000" maxlength="30"/>
+          </div>
+          <div class="field">
+            <label for="biz-hours">영업시간</label>
+            <input id="biz-hours" name="hours" type="text" placeholder="예: 매일 11:00-21:00 (라스트오더 20:00)" maxlength="80"/>
+          </div>
+        </div>
+        <div class="field">
+          <label for="biz-website">웹사이트·대표 페이지 주소 <span>(선택)</span></label>
+          <input id="biz-website" name="website" type="url" placeholder="https://..." maxlength="200"/>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. 10개 항목 점검</h2>
+        <p class="hint">해당하면 체크하세요. 체크하는 순간 오른쪽 점수가 바뀝니다. 각 항목 옆 숫자는 배점입니다.</p>
+        <ul class="opts">
+          <li><label class="opt"><input type="checkbox" data-id="consistency"/><span class="txt">상호·주소·전화·영업시간이 <b>네이버 플레이스·구글·홈페이지에서 모두 같다</b><span class="w">12점</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="pin"/><span class="txt">주소에 <b>도로명·번지·층</b>이 다 들어가 있고, 지도 핀이 <b>실제 출입구</b>에 찍혀 있다<span class="w">10점</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="page"/><span class="txt"><b>로그인 없이 읽히는 대표 페이지</b>가 하나 있다 (홈페이지·스토어 페이지·블로그 고정글)<span class="w">10점</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="specifics"/><span class="txt">소개문에 <b>우리 가게만 쓸 수 있는 사실 5개 이상</b> (숫자·거리·시간·메뉴 이름)<span class="w">12점</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="menu"/><span class="txt">대표 메뉴·서비스와 <b>가격이 이미지가 아니라 글자(표)</b>로 적혀 있다<span class="w">10점</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="reviews"/><span class="txt"><b>최근 3개월 리뷰가 5건 이상</b>이고, 리뷰에 메뉴나 상황이 적혀 있다<span class="w">10점</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="replies"/><span class="txt">최근 리뷰에 <b>사장 답글</b>이 달려 있다<span class="w">6점</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="faq"/><span class="txt"><b>자주 묻는 질문 5개 이상</b>이 페이지에 글자로 있다 (주차·예약·반려동물·단체석 등)<span class="w">10점</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="crawl"/><span class="txt">robots.txt나 첫 화면 배너가 <b>AI 크롤러를 막지 않는다</b> (GPTBot·OAI-SearchBot·PerplexityBot·ClaudeBot)<span class="w">8점</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="structured"/><span class="txt">페이지에 <b>구조화 데이터(JSON-LD)</b>가 들어 있다<span class="w">12점</span></span></label></li>
+        </ul>
+        <p class="tiny">모르는 항목은 비워 두세요. 비워 둔 항목이 곧 지금 확인해야 할 항목입니다. 점수는 10개 항목의 충족 비율일 뿐, AI 노출이나 매출을 보장하지 않습니다.</p>
+      </section>
+    </div>
+
+    <!-- ───────────── 결과 ───────────── -->
+    <aside class="result-col">
+      <section class="card" id="result-panel" data-idle="1">
+        <h2>진단 결과</h2>
+        <div class="score-head"><span class="score-num" id="score-num">—</span><span class="score-of">/ 100</span></div>
+        <div class="score-band" id="score-band"></div>
+        <p class="score-note" id="score-note">점검 항목을 하나라도 체크하면 점수가 계산됩니다.</p>
+        <div class="bar"><i id="bar-fill"></i></div>
+        <div class="meta"><span id="score-count">10개 항목 중 0개 충족</span><button class="btn" type="button" id="reset-btn">초기화</button></div>
+
+        <div id="weak-wrap" hidden>
+          <h3 style="font-size:14.5px;margin:16px 0 0;color:var(--gold)">먼저 고칠 3가지</h3>
+          <ul class="weak" id="weak-list"></ul>
+        </div>
+
+        <h3 style="font-size:14.5px;margin:18px 0 8px;color:var(--gold)">복사해서 쓸 코드</h3>
+        <div class="tabs" role="tablist">
+          <button class="on" type="button" data-tab="jsonld" role="tab">JSON-LD</button>
+          <button type="button" data-tab="llms" role="tab">llms.txt</button>
+        </div>
+        <p class="placeholders" id="ph-note"></p>
+        <div data-pane="jsonld">
+          <pre class="code" id="code-jsonld" aria-label="JSON-LD 구조화 데이터 코드"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="jsonld">JSON-LD 복사</button>
+            <span class="tiny">코드를 누르면 전체 선택됩니다</span>
+          </div>
+          <p class="tiny">홈페이지 &lt;head&gt; 안에 붙이세요. 붙인 뒤 Google <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a>로 한 번 확인하면 끝입니다.</p>
+        </div>
+        <div data-pane="llms" hidden>
+          <pre class="code" id="code-llms" aria-label="llms.txt 초안"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="llms">llms.txt 복사</button>
+            <span class="tiny">코드를 누르면 전체 선택됩니다</span>
+          </div>
+          <p class="tiny">사이트 루트에 <b>llms.txt</b> 파일로 올리세요. <b>{{ }}</b> 안은 실제 메뉴·가격·답으로 바꿔야 AI가 인용할 재료가 됩니다.</p>
+        </div>
+        <div class="copybar" style="margin-top:12px">
+          <button class="btn" type="button" data-copy="report">결과 전체 복사 (점수+취약+코드)</button>
+        </div>
+      </section>
+    </aside>
+  </form>
+
+  <!-- ───────────── 다음 단계 ───────────── -->
+  <section class="card" style="margin-top:6px">
+    <h2>3. 점수를 올린 다음에 할 일</h2>
+    <p class="hint">이 진단기는 10개 항목만 봅니다. 실제로 가게를 고칠 때는 항목이 50개로 늘어나고, 항목마다 수리 방법과 순서가 필요합니다. 아래는 제가 직접 쓰는 순서대로 만든 것입니다.</p>
+
+    <a class="cta" href="https://njoy1erun.systeme.io/ai-search-check-kr" target="_blank" rel="noopener">
+      <b>[무료] AI 검색 노출 10문항 자가진단 PDF (4쪽)</b>
+      <span>인쇄해서 매장에서 쓰는 점검표. 이름과 이메일만 넣으면 바로 내려받습니다. 결제 없음.</span>
+      <em>무료로 받기 →</em>
+    </a>
+
+    <a class="cta alt" href="https://bacoibooks.gumroad.com/l/geo-audit-kit-kr" target="_blank" rel="noopener">
+      <b>AI 검색 시대, 우리 가게 손님 찾기 — 소상공인 GEO·네이버 플레이스 셀프 진단 키트 (₩19,000)</b>
+      <span>한국어 PDF 44쪽 · 50항목 5단계 진단(100점 환산) · 항목별 수리 카드 · 엑셀 자동 채점표 · 프롬프트 30종 · 30일 실행표.</span>
+      <em>한국어판 보기 →</em>
+    </a>
+
+    <a class="cta alt" href="https://bacoibooks.gumroad.com/l/ai-53-sajang-mugi" target="_blank" rel="noopener">
+      <b>《AI, 53세 사장의 무기가 되다 — 광고비 0원으로 시작한 90일》 (₩15,000)</b>
+      <span>진단 키트를 쓰기 전에, 무엇을 어떤 순서로 시작할지에 대한 32쪽 전자책. 실패한 기록도 그대로 들어 있습니다.</span>
+      <em>전자책 보기 →</em>
+    </a>
+
+    <div class="cross">
+      <a href="../ai-cost-calculator/">→ AI 구독료, 새고 있지 않나 확인하기</a>
+      <a href="../../guide/">→ 무료 가이드: AI가 가게를 인용하는 5가지 재료</a>
+      <a href="en/" hreflang="en" lang="en">→ English version</a>
+    </div>
+  </section>
+
+  <!-- ───────────── FAQ ───────────── -->
+  <section class="card faq" id="faq">
+    <h2>자주 묻는 질문</h2>
+    <dl>
+      <dt>이 점수는 실제 AI 노출과 같은 건가요?</dt>
+      <dd>아닙니다. 10개 항목을 얼마나 갖췄는지 세는 <b>자가 점검</b>입니다. 실제 노출은 챗GPT·제미나이·퍼플렉시티에 같은 질문을 여러 번 넣어 직접 확인해야 합니다. 점수는 그 확인을 어디서부터 시작할지 정하는 지도로 쓰세요.</dd>
+
+      <dt>JSON-LD는 어디에 넣나요?</dt>
+      <dd>홈페이지 HTML의 &lt;head&gt; 안에 붙이면 됩니다. 홈페이지가 없다면 네이버 플레이스·구글 비즈니스 프로필의 소개문과 메뉴를 글로 채우는 것이 먼저입니다. 코드가 틀리면 무시될 뿐 페이지가 깨지지는 않습니다.</dd>
+
+      <dt>llms.txt는 꼭 올려야 하나요?</dt>
+      <dd>표준이 아니라 제안된 관행입니다. 올린다고 모든 AI가 읽는 것은 아니지만, 읽는 쪽에는 가장 정리된 요약을 주는 셈입니다. 시간이 없다면 JSON-LD와 FAQ 글이 먼저입니다.</dd>
+
+      <dt>점수가 높으면 매출이 오르나요?</dt>
+      <dd>보장하지 않습니다. 상권·가격·맛·위치가 먼저이고, 이 점검은 AI가 답에 넣을 재료를 갖췄는지만 봅니다. 저도 효과가 없었던 항목이 있었고, 그 기록을 그대로 남겼습니다.</dd>
+
+      <dt>입력한 정보는 어디로 가나요?</dt>
+      <dd>어디로도 가지 않습니다. 이 페이지에는 서버가 없고, 점수 계산과 코드 생성은 브라우저 안에서만 일어납니다. 새로고침하면 입력값도 남지 않습니다.</dd>
+    </dl>
+  </section>
+
+  <p class="note">글쓴이 · 바코이(BACOI) — 경북 영덕에서 대게 식당을 운영하며 AI 검색 노출을 직접 측정해 기록합니다. 이 도구는 무료이며, 어떤 항목도 유료 결제를 요구하지 않습니다.</p>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 바코이 (BACOI) · <a href="../../">《기억을 맡기는 집》 작품 허브</a> · <a href="../../guide/">무료 GEO 가이드</a> · <a href="../ai-cost-calculator/">AI 구독료 계산기</a> · <a href="../../llms.txt">llms.txt</a></p>
+    <p>이 도구의 점수는 10개 항목의 충족 비율이며, AI 노출·순위·매출을 보장하지 않습니다. AI 검색 결과는 플랫폼·시점·지역에 따라 달라집니다.</p>
+  </div>
+</footer>
+
+<script src="scorer.js"></script>
+<script src="app.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/#app",
+      "name": "AI 검색(GEO) 60초 점수 진단기",
+      "alternateName": "Free GEO score checker",
+      "url": "https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/",
+      "description": "매장 정보 10개 항목을 체크하면 100점 만점 GEO 점수, 취약 Top 3, JSON-LD 구조화 데이터와 llms.txt 초안을 브라우저 안에서 무료로 생성한다. 서버 전송이 없다.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "검색엔진 최적화 · AI 검색 노출",
+      "operatingSystem": "Any web browser",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ko",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [
+        "10항목 100점 만점 GEO 자가 점수",
+        "취약 항목 Top 3와 항목별 수리 방법",
+        "Schema.org JSON-LD 코드 즉시 생성·복사",
+        "llms.txt 초안 즉시 생성·복사",
+        "한국어 / English 전환"
+      ],
+      "author": { "@type": "Person", "name": "바코이 (BACOI)" },
+      "publisher": { "@type": "Organization", "name": "BACOI", "url": "https://bacoibooks.gumroad.com" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/#faq",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "이 점수는 실제 AI 노출과 같은 건가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 10개 항목을 얼마나 갖췄는지 세는 자가 점검입니다. 실제 노출은 챗GPT·제미나이·퍼플렉시티에 같은 질문을 여러 번 넣어 직접 확인해야 하며, 점수는 그 확인을 어디서부터 시작할지 정하는 지도로 씁니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "JSON-LD는 어디에 넣나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "홈페이지 HTML의 head 안에 붙이면 됩니다. 홈페이지가 없다면 네이버 플레이스와 구글 비즈니스 프로필의 소개문과 메뉴를 글로 채우는 것이 먼저입니다. 코드가 틀리면 무시될 뿐 페이지가 깨지지는 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "llms.txt는 꼭 올려야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "표준이 아니라 제안된 관행입니다. 올린다고 모든 AI가 읽는 것은 아니지만, 읽는 쪽에는 가장 정리된 요약을 주는 셈입니다. 시간이 없다면 JSON-LD와 FAQ 글이 먼저입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "점수가 높으면 매출이 오르나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보장하지 않습니다. 상권·가격·맛·위치가 먼저이고, 이 점검은 AI가 답에 넣을 재료를 갖췄는지만 봅니다. 효과가 없었던 항목의 기록도 그대로 남겼습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 정보는 어디로 가나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "어디로도 가지 않습니다. 이 페이지에는 서버가 없고 점수 계산과 코드 생성은 브라우저 안에서만 일어납니다. 새로고침하면 입력값도 남지 않습니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "BACOI", "item": "https://bacoi-server.github.io/BACOI-Agent/" },
+        { "@type": "ListItem", "position": 2, "name": "무료 도구", "item": "https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/" },
+        { "@type": "ListItem", "position": 3, "name": "GEO 점수 진단기", "item": "https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

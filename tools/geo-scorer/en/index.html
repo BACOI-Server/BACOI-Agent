@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Free GEO Score Checker — How visible is your business to AI search? | BACOI</title>
+<meta name="description" content="Tick 10 facts about your business and get a score out of 100, your three weakest points, and a JSON-LD schema and llms.txt draft you can paste today. Free, no sign-up, nothing leaves your browser."/>
+<meta name="keywords" content="GEO score, AI search visibility, generative engine optimization, AEO, ChatGPT local business recommendation, JSON-LD generator, llms.txt generator, free audit, local SEO, schema.org"/>
+<meta name="author" content="BACOI"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/"/>
+<link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/"/>
+<link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/"/>
+<link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Free GEO Score Checker — 60 seconds, 10 checks"/>
+<meta property="og:description" content="A score out of 100, your three weakest points, and a JSON-LD + llms.txt draft you can paste today. Free and client-side only."/>
+<meta property="og:url" content="https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:site_name" content="BACOI"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2314161a'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%23c9a86a' font-family='serif'%3EB%3C/text%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../">BACOI</a>
+    <nav>
+      <a class="on" href="./">GEO score checker</a>
+      <a href="../../ai-cost-calculator/en/">AI cost calculator</a>
+      <a href="../../../guide/en/">Free guide</a>
+      <span class="lang"><a href="../" lang="ko">한국어</a><a class="on" href="./">English</a></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>How does your business score<br/>with AI search? — 60-second check</h1>
+    <p class="sub">Tick ten facts about your shop. You get a score out of 100, <b>the three things to fix first</b>, and a <b>JSON-LD schema</b> and <b>llms.txt draft</b> you can paste into your site today — all generated in this page.</p>
+    <div class="badges">
+      <span class="badge"><b>Free</b> · no sign-up</span>
+      <span class="badge"><b>No server</b> · everything runs in your browser</span>
+      <span class="badge">Copy JSON-LD</span>
+      <span class="badge">Copy llms.txt</span>
+    </div>
+  </div>
+
+  <form class="grid" id="geo-form" autocomplete="off">
+
+    <div>
+      <section class="card">
+        <h2>1. Your business</h2>
+        <p class="hint">A name and a type are enough. Leave the rest empty and the code shows <b>{{ }}</b> placeholders for you to fill in.</p>
+        <div class="field">
+          <label for="biz-name">Business name</label>
+          <input id="biz-name" name="name" type="text" placeholder="e.g. Joe's Crab House" maxlength="80"/>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="biz-type">Type <span>(sets the JSON-LD @type)</span></label>
+            <select id="biz-type" name="type">
+              <option value="restaurant" selected>Restaurant (Restaurant)</option>
+              <option value="cafe">Café or bakery (CafeOrCoffeeShop)</option>
+              <option value="lodging">Lodging (LodgingBusiness)</option>
+              <option value="beauty">Beauty or nail studio (BeautySalon)</option>
+              <option value="clinic">Clinic or practice (MedicalClinic)</option>
+              <option value="retail">Retail shop (Store)</option>
+              <option value="pro">Professional service (ProfessionalService)</option>
+              <option value="other">Other (LocalBusiness)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="biz-region">City / area</label>
+            <input id="biz-region" name="region" type="text" placeholder="e.g. Portland, Oregon" maxlength="60"/>
+          </div>
+        </div>
+        <div class="field">
+          <label for="biz-address">Street address <span>(number, street, unit)</span></label>
+          <input id="biz-address" name="address" type="text" placeholder="e.g. 12 Harbour Rd, Unit 1" maxlength="120"/>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="biz-phone">Phone</label>
+            <input id="biz-phone" name="phone" type="tel" placeholder="e.g. +1 503 555 0100" maxlength="30"/>
+          </div>
+          <div class="field">
+            <label for="biz-hours">Opening hours</label>
+            <input id="biz-hours" name="hours" type="text" placeholder="e.g. Daily 11:00–21:00" maxlength="80"/>
+          </div>
+        </div>
+        <div class="field">
+          <label for="biz-website">Website or main page <span>(optional)</span></label>
+          <input id="biz-website" name="website" type="url" placeholder="https://..." maxlength="200"/>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Ten checks</h2>
+        <p class="hint">Tick what is already true. The score on the right updates as you tick. The number beside each line is its weight.</p>
+        <ul class="opts">
+          <li><label class="opt"><input type="checkbox" data-id="consistency"/><span class="txt">Name, address, phone and hours are <b>identical on Google, your map listing and your site</b><span class="w">12</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="pin"/><span class="txt">The address has <b>street, number and unit</b>, and the map pin sits on <b>the real entrance</b><span class="w">10</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="page"/><span class="txt">There is <b>one page anyone can read without logging in</b> (site, store page or pinned post)<span class="w">10</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="specifics"/><span class="txt">Your description has <b>5+ facts only your business can claim</b> (numbers, distances, times, dish names)<span class="w">12</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="menu"/><span class="txt">Signature items and <b>prices are written as text (a table)</b>, not only inside an image<span class="w">10</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="reviews"/><span class="txt"><b>Five or more reviews in the last 3 months</b>, and they name a dish or an occasion<span class="w">10</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="replies"/><span class="txt">You <b>reply to recent reviews</b><span class="w">6</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="faq"/><span class="txt"><b>Five or more FAQs are written out</b> on the page (parking, booking, pets, group seats)<span class="w">10</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="crawl"/><span class="txt">robots.txt and any first-screen banner <b>do not block AI crawlers</b> (GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot)<span class="w">8</span></span></label></li>
+          <li><label class="opt"><input type="checkbox" data-id="structured"/><span class="txt">The page carries <b>structured data (JSON-LD)</b><span class="w">12</span></span></label></li>
+        </ul>
+        <p class="tiny">Leave anything you are unsure about unticked — that is the list to check next. The score is the share of ten checks met; it promises nothing about AI visibility or revenue.</p>
+      </section>
+    </div>
+
+    <aside class="result-col">
+      <section class="card" id="result-panel" data-idle="1">
+        <h2>Your result</h2>
+        <div class="score-head"><span class="score-num" id="score-num">—</span><span class="score-of">/ 100</span></div>
+        <div class="score-band" id="score-band"></div>
+        <p class="score-note" id="score-note">Tick any check on the left and the score is calculated here.</p>
+        <div class="bar"><i id="bar-fill"></i></div>
+        <div class="meta"><span id="score-count">0 of 10 checks met</span><button class="btn" type="button" id="reset-btn">Reset</button></div>
+
+        <div id="weak-wrap" hidden>
+          <h3 style="font-size:14.5px;margin:16px 0 0;color:var(--gold)">Fix these three first</h3>
+          <ul class="weak" id="weak-list"></ul>
+        </div>
+
+        <h3 style="font-size:14.5px;margin:18px 0 8px;color:var(--gold)">Code you can paste</h3>
+        <div class="tabs" role="tablist">
+          <button class="on" type="button" data-tab="jsonld" role="tab">JSON-LD</button>
+          <button type="button" data-tab="llms" role="tab">llms.txt</button>
+        </div>
+        <p class="placeholders" id="ph-note"></p>
+        <div data-pane="jsonld">
+          <pre class="code" id="code-jsonld" aria-label="JSON-LD structured data"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="jsonld">Copy JSON-LD</button>
+            <span class="tiny">Click the code to select all of it</span>
+          </div>
+          <p class="tiny">Paste it inside &lt;head&gt; of your homepage, then check it once with Google <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a>.</p>
+        </div>
+        <div data-pane="llms" hidden>
+          <pre class="code" id="code-llms" aria-label="llms.txt draft"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="llms">Copy llms.txt</button>
+            <span class="tiny">Click the code to select all of it</span>
+          </div>
+          <p class="tiny">Publish it as <b>llms.txt</b> at your site root. Replace every <b>{{ }}</b> with real dishes, prices and answers — that is the part AI can quote.</p>
+        </div>
+        <div class="copybar" style="margin-top:12px">
+          <button class="btn" type="button" data-copy="report">Copy the whole result (score + fixes + code)</button>
+        </div>
+      </section>
+    </aside>
+  </form>
+
+  <section class="card" style="margin-top:6px">
+    <h2>3. What to do after the score</h2>
+    <p class="hint">This checker looks at ten items. Fixing a shop properly takes fifty, each with its own repair and its own order. Below is the sequence I use myself.</p>
+
+    <a class="cta" href="https://njoy1erun.systeme.io/ai-search-check" target="_blank" rel="noopener">
+      <b>[Free] 10-point AI visibility checklist (4-page PDF)</b>
+      <span>A printable checklist to keep at the counter. Enter a name and email and it downloads. No payment, no marketing mail.</span>
+      <em>Get it free →</em>
+    </a>
+
+    <a class="cta alt" href="https://bacoibooks.gumroad.com/l/local-geo-audit-kit" target="_blank" rel="noopener">
+      <b>The AI Search Playbook for Local Businesses — GEO Audit Kit ($14)</b>
+      <span>41-page PDF · 50-point diagnostic across five layers scored out of 100 · repair cards · scoring spreadsheet (EN/KO) · 30 copy-and-paste prompts · JSON-LD and llms.txt templates.</span>
+      <em>See the English edition →</em>
+    </a>
+
+    <div class="cross">
+      <a href="../../ai-cost-calculator/en/">→ Check whether your AI subscriptions are leaking money</a>
+      <a href="../../../guide/en/">→ Free guide: the five things an AI needs to cite a business</a>
+      <a href="../" hreflang="ko" lang="ko">→ 한국어판</a>
+    </div>
+  </section>
+
+  <section class="card faq" id="faq">
+    <h2>FAQ</h2>
+    <dl>
+      <dt>Is this score the same as what AI actually answers?</dt>
+      <dd>No. It counts how many of ten facts you have in place — a self-check. Real visibility is measured by asking ChatGPT, Gemini and Perplexity the same questions several times. Use the score as a map for where to start measuring.</dd>
+
+      <dt>Where does the JSON-LD go?</dt>
+      <dd>Inside the &lt;head&gt; of your homepage. If you have no website, filling in your Google Business Profile and map listing in plain text comes first. Broken schema is ignored; it does not break the page.</dd>
+
+      <dt>Do I have to publish llms.txt?</dt>
+      <dd>It is a proposed convention, not a standard. Publishing it does not make every AI read it, but for those that do it is the cleanest summary you can hand over. If time is short, JSON-LD and written FAQs come first.</dd>
+
+      <dt>Will a high score raise my revenue?</dt>
+      <dd>No promise. Location, price, food and service come first; this checks only whether the material for an answer exists. Some items did nothing for my own shop, and that record is in the kit as it happened.</dd>
+
+      <dt>Where does my input go?</dt>
+      <dd>Nowhere. There is no server: the scoring and the code generation happen in your browser, and a reload leaves nothing behind.</dd>
+    </dl>
+  </section>
+
+  <p class="note">Written by BACOI — a snow-crab restaurant owner in Yeongdeok, South Korea, who measures AI search visibility on his own shop. This tool is free and asks for no payment.</p>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 BACOI · <a href="../../../">Novel hub</a> · <a href="../../../guide/en/">Free GEO guide</a> · <a href="../../ai-cost-calculator/en/">AI cost calculator</a> · <a href="../../../llms.txt">llms.txt</a></p>
+    <p>The score is the share of ten checks met and promises nothing about AI visibility, ranking or revenue. AI answers differ by platform, day and region.</p>
+  </div>
+</footer>
+
+<script src="../scorer.js"></script>
+<script src="../app.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/#app",
+      "name": "Free GEO Score Checker",
+      "alternateName": "AI search visibility score for local businesses",
+      "url": "https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/",
+      "description": "Tick ten facts about a local business and get a score out of 100, the three weakest points, and a JSON-LD schema and llms.txt draft generated in the browser. Free, no server, no sign-up.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Search engine optimization, AI search visibility",
+      "operatingSystem": "Any web browser",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "Ten-check GEO score out of 100",
+        "Three weakest points with a one-line fix each",
+        "Schema.org JSON-LD generated and copyable",
+        "llms.txt draft generated and copyable",
+        "Korean / English switch"
+      ],
+      "author": { "@type": "Person", "name": "BACOI" },
+      "publisher": { "@type": "Organization", "name": "BACOI", "url": "https://bacoibooks.gumroad.com" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this score the same as what AI actually answers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It counts how many of ten facts you have in place, as a self-check. Real visibility is measured by asking ChatGPT, Gemini and Perplexity the same questions several times. The score is a map for where to start measuring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does the JSON-LD go?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Inside the head of your homepage. Without a website, filling in your Google Business Profile and map listing in plain text comes first. Broken schema is ignored and does not break the page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to publish llms.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a proposed convention, not a standard. Publishing it does not make every AI read it, but for those that do it is the cleanest summary available. If time is short, JSON-LD and written FAQs come first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a high score raise my revenue?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No promise. Location, price, food and service come first; the check only covers whether the material for an answer exists. Some items did nothing for the author's own shop and that record was kept."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does my input go?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nowhere. There is no server: scoring and code generation happen in the browser, and a reload leaves nothing behind."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "BACOI", "item": "https://bacoi-server.github.io/BACOI-Agent/" },
+        { "@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/" },
+        { "@type": "ListItem", "position": 3, "name": "GEO score checker", "item": "https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

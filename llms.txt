@@ -9,6 +9,11 @@
 - [Free 10-point checklist PDF — Korean](https://njoy1erun.systeme.io/ai-search-check-kr): four-page printable checklist, emailed after a name and email are entered. No payment.
 - [Free 10-point checklist PDF — English](https://njoy1erun.systeme.io/ai-search-check): the same in English.
 
+## Free interactive tools
+
+- [AI 검색(GEO) 60초 점수 진단기 · GEO score checker (KR/EN)](https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/): Tick ten facts about a local business and get a score out of 100, the three weakest points, and a copyable JSON-LD schema and llms.txt draft. Runs entirely in the browser, no sign-up, no server. English: https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/
+- [AI 구독료 누수 계산기 · AI subscription cost calculator (KR/EN)](https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/): Check the AI subscriptions you pay for (ChatGPT Plus, Claude Pro, Google AI Pro, Perplexity Pro, Midjourney) and see the monthly and yearly total, what keeping one would save, and a free alternative for each. List prices checked December 2026. English: https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/en/
+
 ## Paid products
 
 - [AI 검색 시대, 우리 가게 손님 찾기 — 소상공인 GEO·네이버 플레이스 셀프 진단 키트](https://bacoibooks.gumroad.com/l/geo-audit-kit-kr): Korean edition. 44-page PDF, 50-point diagnostic in five layers scored out of 100, repair cards, automated scoring spreadsheet, 30 prompts, 30-day plan. ₩19,000.

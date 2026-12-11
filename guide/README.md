@@ -2,7 +2,7 @@
 
 > 챗GPT·제미나이·퍼플렉시티·구글 AI가 우리 가게를 답에 넣지 않는 이유와, 사장님이 오늘 혼자 확인할 수 있는 것.
 > 이 글은 읽고 끝나는 글이 아니라, 그대로 해 볼 수 있게 쓴 점검표입니다.
-> English version: [guide/en](../en/) · 무료 PDF 점검표: [받기](https://njoy1erun.systeme.io/ai-search-check-kr)
+> English version: [guide/en](../en/) · 무료 PDF 점검표: [받기](https://njoy1erun.systeme.io/ai-search-check-kr) · 웹 진단기: [60초 GEO 점수 진단기](../tools/geo-scorer/)
 
 요즘 손님은 이렇게 묻습니다. “강구에서 부모님 모시고 갈 조용한 대게집 추천해줘.” 예전엔 포털 검색창에 넣던 질문을 지금은 AI에게 그대로 말합니다. 그리고 AI는 목록이 아니라 문장으로 답합니다. 그 문장에 우리 가게 이름이 없으면, 그 손님에게 우리 가게는 없는 가게입니다.
 

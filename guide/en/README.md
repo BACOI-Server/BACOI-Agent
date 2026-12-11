@@ -1,7 +1,7 @@
 # Why AI doesn't recommend your local business — a free 10-point check
 
 > Your customers now ask an AI where to eat, sleep, get a haircut or buy a sofa. The answer is a short list with a few citations. If your business isn't in it, you don't exist for that customer.
-> Korean version: [guide/](../) · Free checklist PDF: [get it](https://njoy1erun.systeme.io/ai-search-check)
+> Korean version: [guide/](../) · Free checklist PDF: [get it](https://njoy1erun.systeme.io/ai-search-check) · Score it in the browser: [60-second GEO checker](../../tools/geo-scorer/en/)
 
 Being #1 on the map does not put you in that answer. A hundred blog posts do not either. The map and the AI are two different systems, and most local businesses have never audited the second one.
 

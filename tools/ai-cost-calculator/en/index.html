@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI Subscription Cost Calculator — what you actually spend a year | BACOI</title>
+<meta name="description" content="Tick the AI subscriptions you pay for — ChatGPT Plus, Claude Pro, Google AI Pro, Perplexity Pro, Midjourney — and see the monthly and yearly total, what you would save by keeping one and moving the rest to free tiers, and a free alternative for each."/>
+<meta name="keywords" content="AI subscription cost calculator, ChatGPT Plus price, Claude Pro price, Gemini AI Pro price, Midjourney price, Perplexity Pro, cancel AI subscriptions, free AI alternatives, small business AI budget"/>
+<meta name="author" content="BACOI"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/en/"/>
+<link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/"/>
+<link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/en/"/>
+<link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="AI Subscription Cost Calculator — your yearly spend, and the free combination"/>
+<meta property="og:description" content="See what your AI subscriptions cost a year and what keeping just one would save. Free, no sign-up, prices editable."/>
+<meta property="og:url" content="https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/en/"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:site_name" content="BACOI"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2314161a'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%23c9a86a' font-family='serif'%3EB%3C/text%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../">BACOI</a>
+    <nav>
+      <a href="../../geo-scorer/en/">GEO score checker</a>
+      <a class="on" href="./">AI cost calculator</a>
+      <a href="../../../guide/en/">Free guide</a>
+      <span class="lang"><a href="../" lang="ko">한국어</a><a class="on" href="./">English</a></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>What do your AI subscriptions<br/>cost you a year?</h1>
+    <p class="sub">Tick what you pay for. You get the <b>monthly and yearly total</b>, what <b>keeping just one</b> would save, what <b>moving everything to free tiers</b> would save, and a <b>free alternative for each</b>. No card details, and nothing you type leaves the page.</p>
+    <div class="badges">
+      <span class="badge"><b>Free</b> · no sign-up</span>
+      <span class="badge">Editable prices</span>
+      <span class="badge">Currency rate included</span>
+      <span class="badge">No server</span>
+    </div>
+  </div>
+
+  <form class="grid" id="calc-form" autocomplete="off">
+
+    <div>
+      <section class="card">
+        <h2>1. Subscriptions you pay for</h2>
+        <p class="hint">Prices are list prices from each vendor's own pricing page, checked December 2026. If your bill differs (tax, annual billing, your country), edit the amount — the maths uses your number.</p>
+
+        <div class="rate-row">
+          <label for="rate-input"><b>Rate</b> (KRW per $1)</label>
+          <input id="rate-input" type="number" min="1" step="1" value="1450" inputmode="numeric"/>
+          <span>Used to convert dollar and won amounts into one total. Leave it if you are unsure.</span>
+        </div>
+
+        <div class="svc">
+          <label><input type="checkbox" data-id="chatgpt-plus" data-cur="USD" data-price="20"/><span class="svc-name">ChatGPT Plus</span></label>
+          <span class="svc-money"><span class="cur">$</span><input class="price" type="number" min="0" step="0.01" value="20" inputmode="decimal" aria-label="ChatGPT Plus monthly price (USD)"/><span class="unit">/mo</span></span>
+        </div>
+        <div class="svc">
+          <label><input type="checkbox" data-id="chatgpt-go" data-cur="USD" data-price="8"/><span class="svc-name">ChatGPT Go</span></label>
+          <span class="svc-money"><span class="cur">$</span><input class="price" type="number" min="0" step="0.01" value="8" inputmode="decimal" aria-label="ChatGPT Go monthly price (USD)"/><span class="unit">/mo</span></span>
+        </div>
+        <div class="svc">
+          <label><input type="checkbox" data-id="chatgpt-pro" data-cur="USD" data-price="100"/><span class="svc-name">ChatGPT Pro (from $100)</span></label>
+          <span class="svc-money"><span class="cur">$</span><input class="price" type="number" min="0" step="0.01" value="100" inputmode="decimal" aria-label="ChatGPT Pro monthly price (USD)"/><span class="unit">/mo</span></span>
+        </div>
+        <div class="svc">
+          <label><input type="checkbox" data-id="claude-pro" data-cur="USD" data-price="20"/><span class="svc-name">Claude Pro</span></label>
+          <span class="svc-money"><span class="cur">$</span><input class="price" type="number" min="0" step="0.01" value="20" inputmode="decimal" aria-label="Claude Pro monthly price (USD)"/><span class="unit">/mo</span></span>
+        </div>
+        <div class="svc">
+          <label><input type="checkbox" data-id="claude-max" data-cur="USD" data-price="100"/><span class="svc-name">Claude Max</span></label>
+          <span class="svc-money"><span class="cur">$</span><input class="price" type="number" min="0" step="0.01" value="100" inputmode="decimal" aria-label="Claude Max monthly price (USD)"/><span class="unit">/mo</span></span>
+        </div>
+        <div class="svc">
+          <label><input type="checkbox" data-id="gemini-pro" data-cur="KRW" data-price="29000"/><span class="svc-name">Google AI Pro (Gemini) <span class="svc-note">Korean price</span></span></label>
+          <span class="svc-money"><span class="cur">₩</span><input class="price" type="number" min="0" step="100" value="29000" inputmode="numeric" aria-label="Google AI Pro monthly price (KRW)"/><span class="unit">/mo</span></span>
+        </div>
+        <div class="svc">
+          <label><input type="checkbox" data-id="perplexity-pro" data-cur="USD" data-price="20"/><span class="svc-name">Perplexity Pro</span></label>
+          <span class="svc-money"><span class="cur">$</span><input class="price" type="number" min="0" step="0.01" value="20" inputmode="decimal" aria-label="Perplexity Pro monthly price (USD)"/><span class="unit">/mo</span></span>
+        </div>
+        <div class="svc">
+          <label><input type="checkbox" data-id="midjourney-basic" data-cur="USD" data-price="10"/><span class="svc-name">Midjourney Basic</span></label>
+          <span class="svc-money"><span class="cur">$</span><input class="price" type="number" min="0" step="0.01" value="10" inputmode="decimal" aria-label="Midjourney Basic monthly price (USD)"/><span class="unit">/mo</span></span>
+        </div>
+        <div class="svc">
+          <label><input type="checkbox" data-id="midjourney-standard" data-cur="USD" data-price="30"/><span class="svc-name">Midjourney Standard</span></label>
+          <span class="svc-money"><span class="cur">$</span><input class="price" type="number" min="0" step="0.01" value="30" inputmode="decimal" aria-label="Midjourney Standard monthly price (USD)"/><span class="unit">/mo</span></span>
+        </div>
+        <div class="svc">
+          <label><input type="checkbox" data-id="m365-premium" data-cur="USD" data-price="19.99"/><span class="svc-name">Microsoft 365 Premium (with Copilot)</span></label>
+          <span class="svc-money"><span class="cur">$</span><input class="price" type="number" min="0" step="0.01" value="19.99" inputmode="decimal" aria-label="Microsoft 365 Premium monthly price (USD)"/><span class="unit">/mo</span></span>
+        </div>
+
+        <p class="tiny" style="margin:14px 0 6px">Something not listed</p>
+        <input class="custom-name" id="custom-name" type="text" placeholder="e.g. Canva Pro, Cursor, Gamma" maxlength="60"/>
+        <div class="svc" data-custom="1">
+          <label><input type="checkbox" id="custom-check" data-id="custom" data-cur="KRW" data-price="0"/><span class="svc-name">Custom</span></label>
+          <span class="svc-money"><span class="cur">₩</span><input class="price" id="custom-price" type="number" min="0" step="100" value="" placeholder="0" inputmode="numeric" aria-label="Custom subscription monthly price (KRW)"/><span class="unit">/mo</span></span>
+        </div>
+        <p class="tiny">Sources: each vendor's pricing page. Sales tax is added at checkout in many countries, and annual billing is cheaper than the monthly figure (Claude Pro: $200 a year = $16.67 a month).</p>
+      </section>
+    </div>
+
+    <aside class="result-col">
+      <section class="card" id="calc-panel" data-idle="1">
+        <h2>2. Result</h2>
+        <div class="big"><span class="big-num" id="total-month">₩0</span><span class="big-of">/ month</span></div>
+        <div class="meta"><span id="total-year">₩0 / year</span><span id="total-year-usd">$0 / year</span><span id="count">0 paid</span></div>
+        <p class="hintbox" id="calc-hint">No subscription selected yet. Tick what you pay for on the left.</p>
+
+        <div class="field" style="margin-top:14px">
+          <label for="keep-select">The one you actually use</label>
+          <select id="keep-select"></select>
+        </div>
+
+        <table class="cmp">
+          <thead><tr><th>Combination</th><th>Month</th><th>Year</th></tr></thead>
+          <tbody>
+            <tr><th>As it is now</th><td id="row-a-m">₩0</td><td id="row-a-y">₩0</td></tr>
+            <tr><th id="row-b-label">One paid only</th><td id="row-b-m">₩0</td><td id="row-b-y">₩0</td></tr>
+            <tr><th>Everything free</th><td>₩0</td><td>₩0</td></tr>
+          </tbody>
+        </table>
+        <p class="saving" id="saving-line"></p>
+
+        <h3 style="font-size:14.5px;margin:16px 0 0;color:var(--gold)">Free alternative for each</h3>
+        <ul class="free" id="free-list"></ul>
+        <p class="overlap" id="overlap-note" hidden></p>
+
+        <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">
+          <button class="btn primary" type="button" data-copy="report">Copy result</button>
+          <button class="btn" type="button" id="calc-reset">Reset</button>
+        </div>
+        <p class="tiny">Free limits change often. The maths covers money only; it does not promise that a free tier does the same work.</p>
+      </section>
+    </aside>
+  </form>
+
+  <section class="card" style="margin-top:6px">
+    <h2>3. After you see the number</h2>
+    <p class="hint">Cutting subscriptions saves nothing by itself. The point is to spend the difference on finishing one job — that order is what I wrote down.</p>
+
+    <a class="cta" href="https://bacoibooks.gumroad.com/l/ai-53-sajang-mugi" target="_blank" rel="noopener">
+      <b>《AI, 53세 사장의 무기가 되다》 — 90 days with no ad budget (Korean ebook, ₩15,000)</b>
+      <span>A 32-page account of what I did with free tools, in what order, and which parts did nothing. Korean text.</span>
+      <em>See the ebook →</em>
+    </a>
+
+    <a class="cta alt" href="https://bacoibooks.gumroad.com/l/local-geo-audit-kit" target="_blank" rel="noopener">
+      <b>The AI Search Playbook for Local Businesses — GEO Audit Kit ($14)</b>
+      <span>Once the subscriptions are trimmed, make those tools recommend your shop. 41-page PDF, 50-point diagnostic, scoring spreadsheet, JSON-LD and llms.txt templates.</span>
+      <em>See the English edition →</em>
+    </a>
+
+    <a class="cta alt" href="https://njoy1erun.systeme.io/ai-search-check" target="_blank" rel="noopener">
+      <b>[Free] 10-point AI visibility checklist (4-page PDF)</b>
+      <span>Enter a name and email and it downloads. No payment.</span>
+      <em>Get it free →</em>
+    </a>
+
+    <div class="cross">
+      <a href="../../geo-scorer/en/">→ Check your business's AI search score in 60 seconds</a>
+      <a href="../../../guide/en/">→ Free guide: five things an AI needs to cite a business</a>
+      <a href="../" hreflang="ko" lang="ko">→ 한국어판</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>List prices, December 2026</h2>
+    <p class="hint">The defaults in the calculator: monthly list prices from each vendor's page, before tax and without annual discounts.</p>
+    <table class="prices">
+      <thead><tr><th>Vendor</th><th>Plan</th><th>Per month</th></tr></thead>
+      <tbody>
+        <tr><td>OpenAI</td><td>ChatGPT Go / Plus / Pro</td><td>$8 / $20 / from $100</td></tr>
+        <tr><td>Anthropic</td><td>Claude Pro / Max</td><td>$20 ($17 annual) / $100</td></tr>
+        <tr><td>Google</td><td>Google AI Pro (Gemini)</td><td>$19.99 in the US, ₩29,000 in Korea</td></tr>
+        <tr><td>Perplexity</td><td>Perplexity Pro</td><td>$20 ($17 annual)</td></tr>
+        <tr><td>Midjourney</td><td>Basic / Standard</td><td>$10 / $30 (20% off annual)</td></tr>
+        <tr><td>Microsoft</td><td>Microsoft 365 Premium (Copilot)</td><td>$19.99</td></tr>
+      </tbody>
+    </table>
+    <p class="tiny">Sources: claude.com/pricing, chatgpt.com/pricing, one.google.com, perplexity.ai/pro, midjourney.com/pricing, microsoft.com. Vendors change prices without notice.</p>
+  </section>
+
+  <section class="card faq" id="faq">
+    <h2>FAQ</h2>
+    <dl>
+      <dt>How is it calculated?</dt>
+      <dd>Each ticked plan's monthly price times twelve, with dollar amounts converted at the rate you enter. Tax, annual discounts and promo prices are not applied automatically — edit any price to match your bill and the total follows.</dd>
+
+      <dt>What changes if I move to free tiers?</dt>
+      <dd>Lower limits, slower access, and some models or features missing. For a few questions a day the free tiers are usually enough; for all-day work, keeping one paid plan is usually better. The calculator counts money, not capability.</dd>
+
+      <dt>Is annual billing actually cheaper?</dt>
+      <dd>It depends. Claude Pro is $200 a year ($16.67 a month), $40 less than monthly, and Midjourney takes 20% off annual plans. It is money up front, so monthly is better if you might stop halfway.</dd>
+
+      <dt>My bill does not match these prices.</dt>
+      <dd>The figures are list prices read from the vendors' pages in December 2026. Sales tax, app-store fees and country pricing change them. Every amount is editable, and the result recalculates from your number.</dd>
+
+      <dt>Is anything I type saved?</dt>
+      <dd>No. There is no server; the figures stay in the page. No card or account details are asked for at all.</dd>
+    </dl>
+  </section>
+
+  <p class="note">Written by BACOI — a snow-crab restaurant owner in Yeongdeok, South Korea, who pays for and trims his own AI subscriptions. The tool is free and asks for no payment.</p>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 BACOI · <a href="../../../">Novel hub</a> · <a href="../../../guide/en/">Free GEO guide</a> · <a href="../../geo-scorer/en/">GEO score checker</a> · <a href="../../../llms.txt">llms.txt</a></p>
+    <p>Prices are December 2026 list prices and vendors may change them. The calculator counts money only and does not promise what a free tier can do.</p>
+  </div>
+</footer>
+
+<script src="../calc.js"></script>
+<script src="../app.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/en/#app",
+      "name": "AI Subscription Cost Calculator",
+      "alternateName": "Free AI subscription spend calculator",
+      "url": "https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/en/",
+      "description": "Tick the AI subscriptions you pay for and see the monthly and yearly total, what keeping one and moving the rest to free tiers would save, and a free alternative for each service.",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "Subscription cost calculator",
+      "operatingSystem": "Any web browser",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "Monthly and yearly AI subscription total",
+        "Savings from keeping one subscription",
+        "Savings from free tiers only",
+        "A free alternative for each paid tool",
+        "Editable prices and currency rate"
+      ],
+      "author": { "@type": "Person", "name": "BACOI" },
+      "publisher": { "@type": "Organization", "name": "BACOI", "url": "https://bacoibooks.gumroad.com" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/en/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is it calculated?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Each ticked plan's monthly price times twelve, with dollar amounts converted at the rate you enter. Tax, annual discounts and promo prices are not applied automatically; edit any price to match your bill." }
+        },
+        {
+          "@type": "Question",
+          "name": "What changes if I move to free tiers?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Lower limits, slower access and some missing models or features. For a few questions a day free tiers are usually enough; for all-day work keeping one paid plan is usually better. The calculator counts money only." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is annual billing actually cheaper?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It depends. Claude Pro is 200 dollars a year (16.67 a month), 40 dollars less than monthly, and Midjourney takes 20 percent off annual plans. It is money up front, so monthly is better if you might stop." }
+        },
+        {
+          "@type": "Question",
+          "name": "My bill does not match these prices.",
+          "acceptedAnswer": { "@type": "Answer", "text": "The figures are list prices from the vendors' pages in December 2026. Sales tax, app store fees and country pricing change them. Every amount is editable and the result recalculates." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is anything I type saved?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. There is no server; the figures stay in the page. No card or account details are asked for." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "BACOI", "item": "https://bacoi-server.github.io/BACOI-Agent/" },
+        { "@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/en/" },
+        { "@type": "ListItem", "position": 3, "name": "AI cost calculator", "item": "https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/en/" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
