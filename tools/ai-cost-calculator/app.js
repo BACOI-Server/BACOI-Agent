@@ -131,9 +131,14 @@
       els.keepRowLabel.textContent = s.keep ? T.keepRow(s.keep.name) : (LANG === 'en' ? 'One paid only' : '하나만 유지');
     }
     if (els.saving) {
-      if (!list.length) { els.saving.textContent = T.none; }
-      else if (s.savedAnnual > 0) { els.saving.textContent = T.saving(core.money(s.savedAnnual), core.money(s.savedMonthly)); }
-      else { els.saving.textContent = T.savingZero; }
+      if (!list.length) {
+        els.saving.hidden = true;
+        els.saving.textContent = '';
+      } else {
+        els.saving.hidden = false;
+        if (s.savedAnnual > 0) { els.saving.textContent = T.saving(core.money(s.savedAnnual), core.money(s.savedMonthly)); }
+        else { els.saving.textContent = T.savingZero; }
+      }
     }
 
     /* free alternatives */

@@ -49,7 +49,7 @@ main{padding:34px 0 30px}
 .big{display:flex;align-items:baseline;gap:8px;margin:6px 0 2px}
 .big-num{font-size:clamp(30px,6vw,44px);font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
 .big-of{font-size:14px;color:var(--muted)}
-.meta{font-size:12.5px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;margin:0 0 6px}
+.meta{font-size:12.5px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;margin:5px 0 6px}
 .hintbox{font-size:14px;color:var(--ink-soft);background:var(--gold-soft);border-radius:10px;padding:12px 14px;margin:0}
 .cmp{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:13.5px}
 .cmp th,.cmp td{border:1px solid var(--line);padding:8px 10px;text-align:left}
