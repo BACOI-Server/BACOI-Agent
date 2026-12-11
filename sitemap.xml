@@ -4,4 +4,6 @@
   <url><loc>https://bacoi-server.github.io/BACOI-Agent/?lang=en</loc><changefreq>weekly</changefreq><xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/BACOI-Agent/?lang=en"/></url>
   <url><loc>https://bacoi-server.github.io/BACOI-Agent/?lang=ja</loc><changefreq>weekly</changefreq><xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/BACOI-Agent/?lang=ja"/></url>
   <url><loc>https://bacoi-server.github.io/BACOI-Agent/?lang=es</loc><changefreq>weekly</changefreq><xhtml:link rel="alternate" hreflang="es" href="https://bacoi-server.github.io/BACOI-Agent/?lang=es"/></url>
+  <url><loc>https://bacoi-server.github.io/BACOI-Agent/guide/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/BACOI-Agent/guide/"/></url>
+  <url><loc>https://bacoi-server.github.io/BACOI-Agent/guide/en/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/BACOI-Agent/guide/en/"/></url>
 </urlset>

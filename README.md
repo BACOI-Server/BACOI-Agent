@@ -8,7 +8,8 @@ A Korean psychological mystery in ten chapters. **Chapters 1–3 are free in fou
 
 ## Read
 
-- **Web reading hub (KR · EN · JA · ES)** — open `index.html`, or the published site.
+- **Web reading hub (KR · EN · JA · ES)** — open `index.html`, or the published site:
+  https://bacoi-server.github.io/BACOI-Agent/
   The page detects your browser language and switches with the KR / EN / 日本語 / ES buttons.
 
 ## Free sample EPUB (Chapter 1)
@@ -24,10 +25,28 @@ A Korean psychological mystery in ten chapters. **Chapters 1–3 are free in fou
 
 EPUB 3.0, cover + illustrations + embedded serif font, 102 paragraphs each, free to download and share unaltered.
 
+## 무료 가이드 · Free guide — AI 검색 노출 (GEO) 셀프 점검
+
+같은 저장소에, 지도 1위인데도 AI가 가게를 추천하지 않는 이유와 **30분 안에 혼자 확인할 수 있는 10문항 점검표**를 무료로 공개합니다. (This repo also hosts a free guide for local businesses.)
+
+- **한국어** — https://bacoi-server.github.io/BACOI-Agent/guide/
+- **English** — https://bacoi-server.github.io/BACOI-Agent/guide/en/
+
+AI가 답에 인용하려면 필요한 다섯 가지 재료(**FACTS**: Fact · Access · Context · Trust · Structure), 10문항 점검과 점수 구간, 무엇부터 고칠지의 순서, 그리고 실제로 쓸 수 있는 무료 PDF 점검표 링크가 들어 있습니다. 매출·순위 상승을 약속하는 문구는 넣지 않았습니다. / The guide contains no revenue or ranking promises — only what to check and what is measurable.
+
+- 무료 10문항 점검표 PDF (한국어): https://njoy1erun.systeme.io/ai-search-check-kr
+- Free 10-point checklist PDF (English): https://njoy1erun.systeme.io/ai-search-check
+- 50항목 진단 키트 · 한국어판 (₩19,000): https://bacoibooks.gumroad.com/l/geo-audit-kit-kr
+- 50-point audit kit · English ($14): https://bacoibooks.gumroad.com/l/local-geo-audit-kit
+- 전자책 《AI, 53세 사장의 무기가 되다》 (₩15,000): https://bacoibooks.gumroad.com/l/ai-53-sajang-mugi
+
+Machine-readable summary for AI crawlers: [`llms.txt`](llms.txt)
+
 ## Rights
 
 Text and images © 2026 BACOI. All rights reserved.
 Chapters 1–3 may be read and shared free of charge in their complete, unaltered form.
 No commercial redistribution, translation, or derivative use without permission.
+The guide pages may be copied and used in a shop with attribution.
 
 This is a work of fiction. All characters, institutions and events are invented.

@@ -1,3 +1,30 @@
 User-agent: *
 Allow: /
+
+# AI search crawlers are welcome (answers may cite these pages).
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://bacoi-server.github.io/BACOI-Agent/sitemap.xml
+# Machine-readable index: https://bacoi-server.github.io/BACOI-Agent/llms.txt
