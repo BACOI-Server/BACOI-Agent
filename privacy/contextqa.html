@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ContextQA — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 46rem; margin: 3rem auto; padding: 0 1.25rem; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  h1 { font-size: 1.8rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  code { background: rgba(127,127,127,.16); padding: .1rem .3rem; border-radius: .25rem; }
+  .meta { opacity: .7; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>ContextQA — Privacy Policy</h1>
+<p class="meta">Applies to the ContextQA app for Atlassian Cloud (Forge), including its Rovo MCP tools.<br>Last updated: 12 December 2026</p>
+
+<h2>1. What ContextQA does</h2>
+<p>ContextQA reads Confluence pages and Jira issues that the person invoking a tool is already allowed to see, scores them for documentation quality and AI readiness, and returns the score, findings, and suggested fixes to that person's AI agent or to the person directly. It is read-only.</p>
+
+<h2>2. Data we collect or store</h2>
+<p><strong>None.</strong> ContextQA does not create a database, does not store page text, issue text, account identifiers, or results, and does not send any content outside Atlassian. There is no external server, no analytics service, and no advertising or tracking code.</p>
+
+<h2>3. How content is processed</h2>
+<p>When a tool is invoked, the app fetches the requested page or issue through Atlassian's REST APIs using the invoking user's own permissions. The analysis runs inside the Forge runtime (Atlassian-hosted, "Runs on Atlassian"), on that request only. The result is returned to the caller and is not retained by the app.</p>
+
+<h2>4. Permissions the app requests</h2>
+<ul>
+  <li><code>read:page:confluence</code>, <code>read:space:confluence</code>, <code>search:confluence</code> — to read and search Confluence content the user can already access.</li>
+  <li><code>read:jira-work</code> — to read Jira issues the user can already access.</li>
+</ul>
+<p>The app requests no write permissions and cannot modify, delete, or publish content.</p>
+
+<h2>5. Third parties</h2>
+<p>No third-party services are used. No large-language-model provider is called by the app; scoring is deterministic and runs locally in the Forge function.</p>
+
+<h2>6. Data retention and deletion</h2>
+<p>Because nothing is stored, there is nothing to retain or delete. Uninstalling the app removes its access immediately.</p>
+
+<h2>7. Children</h2>
+<p>The app is a workplace tool and is not directed at children.</p>
+
+<h2>8. Changes</h2>
+<p>Material changes to this policy will be published on this page with a new date.</p>
+
+<h2>9. Contact</h2>
+<p>Questions about this policy: <a href="mailto:njoy1erun@gmail.com">njoy1erun@gmail.com</a></p>
+<p><a href="./terms.html">Terms of Service</a></p>
+</body>
+</html>
