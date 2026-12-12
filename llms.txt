@@ -12,6 +12,7 @@
 ## Free interactive tools
 
 - [AI 검색(GEO) 60초 점수 진단기 · GEO score checker (KR/EN)](https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/): Tick ten facts about a local business and get a score out of 100, the three weakest points, and a copyable JSON-LD schema and llms.txt draft. Runs entirely in the browser, no sign-up, no server. English: https://bacoi-server.github.io/BACOI-Agent/tools/geo-scorer/en/
+- [AI 검색 인용 메타태그·llms.txt 10초 생성기 · GEO meta tag & llms.txt generator (KR/EN)](https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/): Business name, one-line summary and URL in, four copyable files out — llms.txt in the llmstxt.org shape, a robots.txt that names and allows AI crawlers (or allows search bots only), Schema.org JSON-LD for 11 business types plus FAQPage, and meta/Open Graph tags. Browser-only, no sign-up. English: https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/en/
 - [AI 구독료 누수 계산기 · AI subscription cost calculator (KR/EN)](https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/): Check the AI subscriptions you pay for (ChatGPT Plus, Claude Pro, Google AI Pro, Perplexity Pro, Midjourney) and see the monthly and yearly total, what keeping one would save, and a free alternative for each. List prices checked December 2026. English: https://bacoi-server.github.io/BACOI-Agent/tools/ai-cost-calculator/en/
 
 ## Paid products
