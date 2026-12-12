@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>llms.txt &amp; AI meta tag generator — JSON-LD, robots.txt in 10 seconds | BACOI</title>
+<meta name="description" content="Type your business name, one-line summary and URL. Get llms.txt, a robots.txt that lets AI crawlers in, Schema.org JSON-LD and meta tags you can copy in one click. No sign-up, nothing leaves your browser."/>
+<meta name="keywords" content="llms.txt generator, llms.txt, JSON-LD generator, schema.org, GEO, AEO, generative engine optimization, AI search visibility, ChatGPT citation, Perplexity, robots.txt AI crawlers, local business website, free tool"/>
+<meta name="author" content="BACOI"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/en/"/>
+<link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/"/>
+<link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/en/"/>
+<link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/en/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="llms.txt &amp; AI meta tag generator — free, no sign-up"/>
+<meta property="og:description" content="llms.txt, robots.txt (AI crawlers allowed), JSON-LD and meta tags from one small form. Runs entirely in your browser."/>
+<meta property="og:url" content="https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/en/"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:site_name" content="BACOI"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2314161a'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%23c9a86a' font-family='serif'%3EB%3C/text%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../">BACOI</a>
+    <nav>
+      <a class="on" href="./">llms.txt generator</a>
+      <a href="../../geo-scorer/en/">GEO score checker</a>
+      <a href="../../ai-cost-calculator/en/">AI cost calculator</a>
+      <a href="../../../guide/en/">Free guide</a>
+      <span class="lang"><a href="../" lang="ko">한국어</a><a class="on" href="./">English</a></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>Meta tags and llms.txt<br/>in the shape AI answers quote</h1>
+    <p class="sub">Enter a business name, one-line summary and URL. The page builds <b>llms.txt</b>, a <b>robots.txt that lets AI crawlers in</b>, <b>Schema.org JSON-LD</b> and <b>meta tags (Open Graph, Twitter, canonical)</b> on the right — each one a single click to copy. No server, no account, no payment.</p>
+    <div class="badges">
+      <span class="badge"><b>Free</b> · no sign-up</span>
+      <span class="badge"><b>Zero upload</b> · generated in your browser</span>
+      <span class="badge">llms.txt · robots.txt · JSON-LD · meta tags</span>
+      <span class="badge">English / 한국어</span>
+    </div>
+  </div>
+
+  <form class="grid" id="gen-form" autocomplete="off">
+
+    <!-- ───────────────── inputs ───────────────── -->
+    <div>
+      <section class="card">
+        <h2>1. What you are building</h2>
+        <p class="hint">Four files at once. The second control below decides what the generated robots.txt tells AI crawlers.</p>
+        <div class="two">
+          <div class="field">
+            <label for="f-type">Site type <span>(JSON-LD type)</span></label>
+            <select id="f-type">
+              <option value="restaurant" selected>Restaurant / food service</option>
+              <option value="cafe">Cafe or bakery (CafeOrCoffeeShop)</option>
+              <option value="lodging">Lodging (LodgingBusiness)</option>
+              <option value="beauty">Salon, nail, skincare (BeautySalon)</option>
+              <option value="clinic">Clinic, practice (MedicalClinic)</option>
+              <option value="retail">Shop, retail store (Store)</option>
+              <option value="pro">Professional service, studio (ProfessionalService)</option>
+              <option value="org">Company, brand, nonprofit (Organization)</option>
+              <option value="store">Online store (OnlineStore)</option>
+              <option value="person">Individual, writer, creator (Person)</option>
+              <option value="site">Blog or content site (WebSite)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-bots">AI crawlers <span>(robots.txt)</span></label>
+            <select id="f-bots">
+              <option value="all" selected>Allow all — I want to be quoted (recommended)</option>
+              <option value="search">Search only — block model training</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Site information</h2>
+        <p class="hint">Name, one-line summary and URL are enough to get usable files. Anything you leave empty appears as a <b>{{ }}</b> placeholder.</p>
+        <div class="two">
+          <div class="field">
+            <label for="f-name">Name <span>(business, brand, pen name)</span></label>
+            <input id="f-name" type="text" placeholder="e.g. Hajeo Snack Bar" maxlength="80"/>
+          </div>
+          <div class="field">
+            <label for="f-url">Site URL</label>
+            <input id="f-url" type="text" placeholder="e.g. https://example.com" maxlength="200" inputmode="url"/>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-tagline">One-line summary <span>(llms.txt summary and meta description)</span></label>
+          <input id="f-tagline" type="text" placeholder="e.g. A gimbap and ramen shop in Ganggu, Yeongdeok, open from 8am. Parking for 5 cars." maxlength="200"/>
+          <div class="count" id="desc-count">Meta description 0/160</div>
+        </div>
+        <div class="field">
+          <label for="f-title">Page title <span>(optional — defaults to name + summary)</span></label>
+          <input id="f-title" type="text" placeholder="e.g. Hajeo Snack Bar — gimbap and ramen in Ganggu" maxlength="120"/>
+          <div class="count" id="title-count">Title 0/60</div>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="f-region">City / region</label>
+            <input id="f-region" type="text" placeholder="e.g. Ganggu-myeon, Yeongdeok, Korea" maxlength="60"/>
+          </div>
+          <div class="field">
+            <label for="f-address">Street address</label>
+            <input id="f-address" type="text" placeholder="e.g. 12 Hajeo-gil, Ganggu-myeon" maxlength="120"/>
+          </div>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="f-phone">Phone</label>
+            <input id="f-phone" type="tel" placeholder="e.g. +82 54 000 0000" maxlength="30"/>
+          </div>
+          <div class="field">
+            <label for="f-email">Email <span>(optional)</span></label>
+            <input id="f-email" type="email" placeholder="e.g. hello@example.com" maxlength="120"/>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. The material AI quotes <span style="font-weight:400;color:var(--muted)">(optional, but this is the point)</span></h2>
+        <p class="hint">AI answers quote <b>facts with numbers, hours and names</b>, not marketing lines. One per line; three to eight is plenty.</p>
+        <div class="field">
+          <label for="f-facts">Key facts <span>(one per line)</span></label>
+          <textarea id="f-facts" rows="4" placeholder="Open daily 08:00-20:00, last order 19:30&#10;Tuna gimbap 3,500 KRW · ramen 4,000 KRW&#10;3 minutes by car from Ganggu harbour, parking for 5 cars&#10;Phone reservations for parties of 4 or more"></textarea>
+        </div>
+        <div class="field">
+          <label for="f-pages">Main pages <span>(one per line: “title | URL | description”)</span></label>
+          <textarea id="f-pages" rows="3" placeholder="Home | https://example.com/ | About, menu, directions&#10;Menu and prices | https://example.com/menu/ | Full price list&#10;Directions | https://example.com/visit/ | Parking and bus"></textarea>
+        </div>
+        <div class="field">
+          <label for="f-faq">FAQ <span>(one per line: “question | answer”)</span></label>
+          <textarea id="f-faq" rows="3" placeholder="Is there parking? | Free parking for up to 5 cars in front of the shop.&#10;Do you take reservations? | By phone for parties of 4 or more."></textarea>
+        </div>
+        <div class="toolbar">
+          <button class="btn" type="button" id="example-btn">Fill with an example</button>
+          <button class="btn" type="button" id="reset-btn">Clear all</button>
+        </div>
+        <p class="tiny">Nothing you type here leaves this browser. Reloading the page clears it.</p>
+      </section>
+    </div>
+
+    <!-- ───────────────── output ───────────────── -->
+    <aside class="result-col">
+      <section class="card" id="result-card">
+        <h2>Your files</h2>
+        <p class="statline" id="stats-line">llms.txt 0 chars · pages 0 · FAQ 0</p>
+        <div class="tabs" role="tablist">
+          <button class="on" type="button" data-tab="llms" role="tab">llms.txt</button>
+          <button type="button" data-tab="robots" role="tab">robots.txt</button>
+          <button type="button" data-tab="jsonld" role="tab">JSON-LD</button>
+          <button type="button" data-tab="meta" role="tab">Meta tags</button>
+        </div>
+        <p class="placeholders" id="ph-note"></p>
+
+        <div data-pane="llms">
+          <pre class="code" id="code-llms" aria-label="Generated llms.txt"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="llms">Copy llms.txt</button>
+            <span class="tiny">Click the code to select all of it</span>
+          </div>
+          <p class="tiny">Upload it as <b>llms.txt</b> at your site root — it should open at <b>https://your-site/llms.txt</b>.</p>
+        </div>
+
+        <div data-pane="robots" hidden>
+          <pre class="code" id="code-robots" aria-label="Generated robots.txt"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="robots">Copy robots.txt</button>
+          </div>
+          <p class="tiny">If you already have a robots.txt, do not replace it: add only the AI crawler block and the Sitemap line to the end. Overwriting drops rules that were already there.</p>
+        </div>
+
+        <div data-pane="jsonld" hidden>
+          <pre class="code" id="code-jsonld" aria-label="Generated JSON-LD"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="jsonld">Copy JSON-LD</button>
+          </div>
+          <p class="tiny">Paste it inside your page's &lt;head&gt;. Then check it once with the <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a> and the <a href="https://validator.schema.org/" target="_blank" rel="noopener">Schema Markup Validator</a>.</p>
+        </div>
+
+        <div data-pane="meta" hidden>
+          <pre class="code" id="code-meta" aria-label="Generated meta tags"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="meta">Copy meta tags</button>
+          </div>
+          <p class="tiny">If you already have a &lt;title&gt; or meta description, delete those first. Two of each lets a search engine pick the wrong one.</p>
+        </div>
+
+        <div class="copybar" style="margin-top:14px">
+          <button class="btn" type="button" data-copy="all">Copy all four files</button>
+          <button class="btn" type="button" data-copy="head">Copy as one &lt;head&gt; block</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Ten-minute check after publishing</h2>
+        <ol style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-soft);line-height:1.8">
+          <li>Open <b>/llms.txt</b> and <b>/robots.txt</b> in a browser and confirm they load as text</li>
+          <li>Run your URL through the <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a> and check the JSON-LD is detected</li>
+          <li>Ask ChatGPT, Gemini and Perplexity the same question three times and write down whether your site is cited — including when it is not</li>
+        </ol>
+        <p class="tiny">Whether you are cited depends on platform, timing and region, and publishing these files does not guarantee it. Failed checks get written down here too.</p>
+      </section>
+    </aside>
+  </form>
+
+  <!-- ───────────────── next steps ───────────────── -->
+  <section class="card" style="margin-top:6px">
+    <h2>4. The format is done — now the content</h2>
+    <p class="hint">This tool produces the <b>format</b>. Whether AI cites a page still comes down to the facts, menu, FAQ and reviews inside it. Here is what to look at next, in order.</p>
+
+    <a class="cta" href="https://njoy1erun.systeme.io/ai-search-check" target="_blank" rel="noopener">
+      <b>[Free] 10-point AI visibility checklist PDF (4 pages)</b>
+      <span>A printable list to use at the counter. Name and email, no payment.</span>
+      <em>Get it free →</em>
+    </a>
+
+    <a class="cta alt" href="https://bacoibooks.gumroad.com/l/local-geo-audit-kit" target="_blank" rel="noopener">
+      <b>The AI Search Playbook for Local Businesses — GEO Audit Kit ($14)</b>
+      <span>41-page PDF, 50 checks in five layers scored out of 100, repair cards, bilingual EN/KO scoring spreadsheet, 30 prompts, a 30-day plan — including when and how to fill the four files this tool generates.</span>
+      <em>See the English edition →</em>
+    </a>
+
+    <a class="cta alt" href="https://bacoibooks.gumroad.com/l/geo-audit-kit-kr" target="_blank" rel="noopener">
+      <b>한국어판: 소상공인 GEO·네이버 플레이스 셀프 진단 키트 (₩19,000)</b>
+      <span>For Korean local businesses: 44-page PDF, 50 checks, repair cards, scoring spreadsheet, 30 prompts, 30-day plan.</span>
+      <em>Korean edition →</em>
+    </a>
+
+    <a class="cta alt" href="https://bacoibooks.gumroad.com/l/ai-53-sajang-mugi" target="_blank" rel="noopener">
+      <b>《AI, 53세 사장의 무기가 되다》 — 90 days of marketing with zero ad spend (₩15,000)</b>
+      <span>A 32-page Korean ebook for owners who do not know where to start: what to do first, in what order, including what did not work.</span>
+      <em>Korean ebook →</em>
+    </a>
+
+    <a class="cta alt" href="https://github.com/BACOI-Server/zerolabel-geo-mcp" target="_blank" rel="noopener">
+      <b>For developers: ZeroLabel GEO MCP — free, no API key (GitHub, MIT)</b>
+      <span>Connect it to Claude Desktop, Claude Code or Cursor and the model does this itself: score a local business (geo_audit_score), generate JSON-LD and llms.txt (generate_geo_files), and compare several AI answers without brand bias (zerolabel_blind_rubric). Python standard library only.</span>
+      <em>Open zerolabel-geo-mcp →</em>
+    </a>
+
+    <div class="cross">
+      <a href="../../geo-scorer/en/">→ Score a business out of 100</a>
+      <a href="../../ai-cost-calculator/en/">→ Check your AI subscriptions for leaks</a>
+      <a href="../../../guide/en/">→ Free guide: the five things an AI needs</a>
+      <a href="../" hreflang="ko" lang="ko">→ 한국어판</a>
+    </div>
+  </section>
+
+  <!-- ───────────────── FAQ ───────────────── -->
+  <section class="card faq" id="faq">
+    <h2>FAQ</h2>
+    <dl>
+      <dt>Will publishing llms.txt make AI cite my business?</dt>
+      <dd>No guarantee. llms.txt is a <a href="https://llmstxt.org" target="_blank" rel="noopener">proposed convention</a>, not a standard, and only some AI services read it. What it does is hand a reader the cleanest summary you have, and it costs almost nothing to produce. The order that matters is <b>facts on the page → JSON-LD → llms.txt</b>.</dd>
+
+      <dt>Can I just overwrite my existing robots.txt?</dt>
+      <dd>No. An existing file may block admin pages or staging paths, and replacing it drops those rules. Add only the <b>AI crawler block and the Sitemap line</b> from the generated output to the end of your file.</dd>
+
+      <dt>Does blocking training crawlers reduce citations too?</dt>
+      <dd>It can. Some services apply one setting to both training and search grounding — Google-Extended is the clearest case — so “search only” can also reduce how often that AI answers with your page. If being cited is the goal, keep the default (allow all).</dd>
+
+      <dt>Which JSON-LD type should I pick?</dt>
+      <dd>The closest match to what you actually are: Restaurant for food service, CafeOrCoffeeShop for a cafe, OnlineStore if you only sell online. When it is ambiguous, ProfessionalService or Organization is safe and can be changed later.</dd>
+
+      <dt>Where does my input go?</dt>
+      <dd>Nowhere. There is no server on this page; the files are built in your browser. Reloading the page clears the fields.</dd>
+    </dl>
+  </section>
+
+  <p class="note">Written by BACOI — a restaurant owner in Yeongdeok, South Korea, who measures AI search visibility on his own business and writes down the results. This tool is free; no field asks you to pay.</p>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 BACOI · <a href="../../../">Novel hub</a> · <a href="../../../guide/en/">Free GEO guide</a> · <a href="../../geo-scorer/en/">GEO score checker</a> · <a href="../../ai-cost-calculator/en/">AI cost calculator</a> · <a href="../../../llms.txt">llms.txt</a></p>
+    <p>This tool builds format files; it does not promise AI visibility, rankings or revenue. AI search results differ by platform, date and region.</p>
+  </div>
+</footer>
+
+<script>
+window.__EXAMPLE = {
+  type: 'restaurant',
+  name: 'Hajeo Snack Bar',
+  tagline: 'A gimbap and ramen shop in Ganggu, Yeongdeok, open from 8am. Parking for 5 cars in front.',
+  title: 'Hajeo Snack Bar — gimbap and ramen in Ganggu, Yeongdeok',
+  url: 'https://example.com',
+  region: 'Ganggu-myeon, Yeongdeok, Korea',
+  address: '12 Hajeo-gil, Ganggu-myeon, Yeongdeok',
+  phone: '+82 54 000 0000',
+  email: 'hello@example.com',
+  facts: 'Open daily 08:00-20:00, last order 19:30\nTuna gimbap 3,500 KRW · ramen 4,000 KRW\n3 minutes by car from Ganggu harbour, parking for 5 cars\nPhone reservations for parties of 4 or more',
+  pages: 'Home | https://example.com/ | About, menu, directions\nMenu and prices | https://example.com/menu/ | Full price list\nDirections | https://example.com/visit/ | Parking and bus',
+  faq: 'Is there parking? | Free parking for up to 5 cars in front of the shop.\nDo you take reservations? | By phone for parties of 4 or more.',
+  bots: 'all'
+};
+</script>
+<script src="../gen.js"></script>
+<script src="../app.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/en/#app",
+      "name": "llms.txt & AI meta tag generator",
+      "url": "https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/en/",
+      "description": "Generates llms.txt, an AI-crawler-friendly robots.txt, Schema.org JSON-LD and meta tags in the browser from a business name, one-line summary and URL. Nothing is uploaded.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Generative engine optimization, structured data",
+      "operatingSystem": "Any web browser",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "llms.txt in the llmstxt.org shape",
+        "robots.txt that allows named AI crawlers",
+        "Schema.org JSON-LD for 11 business types, plus FAQPage",
+        "Meta tags, Open Graph and canonical",
+        "Copy all four files or one head block",
+        "English / Korean"
+      ],
+      "author": { "@type": "Person", "name": "BACOI" },
+      "publisher": { "@type": "Organization", "name": "BACOI", "url": "https://bacoibooks.gumroad.com" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/en/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        { "@type": "Question", "name": "Will publishing llms.txt make AI cite my business?", "acceptedAnswer": { "@type": "Answer", "text": "No guarantee. llms.txt is a proposed convention, not a standard, and only some AI services read it. It hands a reader the cleanest summary you have at almost no cost. The order that matters is facts on the page, then JSON-LD, then llms.txt." } },
+        { "@type": "Question", "name": "Can I just overwrite my existing robots.txt?", "acceptedAnswer": { "@type": "Answer", "text": "No. An existing file may block admin or staging paths and replacing it drops those rules. Add only the AI crawler block and the Sitemap line to the end of your file." } },
+        { "@type": "Question", "name": "Does blocking training crawlers reduce citations too?", "acceptedAnswer": { "@type": "Answer", "text": "It can. Some services apply one setting to both training and search grounding, Google-Extended being the clearest case, so search-only can also reduce how often that AI answers with your page. If being cited is the goal, keep allow-all." } },
+        { "@type": "Question", "name": "Which JSON-LD type should I pick?", "acceptedAnswer": { "@type": "Answer", "text": "The closest match to what you actually are: Restaurant for food service, CafeOrCoffeeShop for a cafe, OnlineStore if you only sell online. When ambiguous, ProfessionalService or Organization is safe and can change later." } },
+        { "@type": "Question", "name": "Where does my input go?", "acceptedAnswer": { "@type": "Answer", "text": "Nowhere. There is no server on this page; the files are built in your browser and reloading clears the fields." } }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "BACOI", "item": "https://bacoi-server.github.io/BACOI-Agent/" },
+        { "@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://bacoi-server.github.io/BACOI-Agent/tools/" },
+        { "@type": "ListItem", "position": 3, "name": "llms.txt generator", "item": "https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/en/" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

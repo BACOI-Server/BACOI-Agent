@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI 검색 인용 메타태그·llms.txt 10초 생성기 — JSON-LD·robots.txt까지 | 바코이</title>
+<meta name="description" content="가게 이름·주소·설명만 넣으면 llms.txt, AI 봇을 허용한 robots.txt, Schema.org JSON-LD, 메타태그를 한 번에 만들어 복사합니다. 회원가입·결제·서버 전송 없이 브라우저 안에서만."/>
+<meta name="keywords" content="llms.txt 생성기, llms.txt generator, JSON-LD 생성기, schema.org, GEO, AEO, AI 검색 최적화, ChatGPT 가게 추천, 제미나이 인용, 퍼플렉시티 노출, robots.txt AI 봇, 소상공인 홈페이지, generative engine optimization"/>
+<meta name="author" content="BACOI"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/"/>
+<link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/"/>
+<link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/en/"/>
+<link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="AI 검색 인용 메타태그·llms.txt 10초 생성기 — 무료"/>
+<meta property="og:description" content="llms.txt · robots.txt(AI 봇 허용) · JSON-LD · 메타태그를 입력 한 번으로 생성해 복사. 브라우저 안에서만 돌아가는 무료 도구."/>
+<meta property="og:url" content="https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/"/>
+<meta property="og:locale" content="ko_KR"/>
+<meta property="og:site_name" content="BACOI"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2314161a'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%23c9a86a' font-family='serif'%3EB%3C/text%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../">BACOI · 바코이</a>
+    <nav>
+      <a class="on" href="./">llms.txt 생성기</a>
+      <a href="../geo-scorer/">GEO 점수 진단기</a>
+      <a href="../ai-cost-calculator/">AI 구독료 계산기</a>
+      <a href="../../guide/">무료 가이드</a>
+      <span class="lang"><a class="on" href="./">한국어</a><a href="en/" lang="en">English</a></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>AI가 인용하는 형식으로,<br/>메타태그·llms.txt를 10초에</h1>
+    <p class="sub">가게(사이트) 이름과 한 줄 소개, 주소만 넣으세요. <b>llms.txt</b>, <b>AI 봇을 허용한 robots.txt</b>, <b>Schema.org JSON-LD</b>, <b>메타태그(OG·트위터·canonical)</b>가 오른쪽에서 바로 만들어지고, 버튼 한 번으로 복사됩니다. 서버도 회원가입도 없습니다.</p>
+    <div class="badges">
+      <span class="badge"><b>무료</b> · 로그인 없음</span>
+      <span class="badge"><b>서버 전송 0</b> · 브라우저 안에서 생성</span>
+      <span class="badge">llms.txt · robots.txt · JSON-LD · 메타태그</span>
+      <span class="badge">한국어 / English</span>
+    </div>
+  </div>
+
+  <form class="grid" id="gen-form" autocomplete="off">
+
+    <!-- ───────────────── 입력 ───────────────── -->
+    <div>
+      <section class="card">
+        <h2>1. 무엇을 만들까요</h2>
+        <p class="hint">네 가지 파일을 한 번에 만듭니다. 아래는 그중 robots.txt에 적을 “AI 봇에게 어떻게 할지”입니다.</p>
+        <div class="two">
+          <div class="field">
+            <label for="f-type">사이트 유형 <span>(JSON-LD 종류)</span></label>
+            <select id="f-type">
+              <option value="restaurant" selected>음식점·식당 (Restaurant)</option>
+              <option value="cafe">카페·베이커리 (CafeOrCoffeeShop)</option>
+              <option value="lodging">숙박업 (LodgingBusiness)</option>
+              <option value="beauty">미용·네일·피부관리 (BeautySalon)</option>
+              <option value="clinic">병원·의원·한의원 (MedicalClinic)</option>
+              <option value="retail">소매·매장 (Store)</option>
+              <option value="pro">전문 서비스·공방·학원 (ProfessionalService)</option>
+              <option value="org">회사·브랜드·단체 (Organization)</option>
+              <option value="store">온라인 스토어 (OnlineStore)</option>
+              <option value="person">개인·작가·크리에이터 (Person)</option>
+              <option value="site">블로그·콘텐츠 사이트 (WebSite)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-bots">AI 크롤러 <span>(robots.txt)</span></label>
+            <select id="f-bots">
+              <option value="all" selected>모두 허용 — 인용되길 원함 (추천)</option>
+              <option value="search">검색용만 허용 — 학습용은 차단</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. 사이트 정보</h2>
+        <p class="hint">이름·한 줄 소개·주소 세 개만 넣어도 바로 쓸 수 있습니다. 비워 둔 값은 코드에 <b>{{ }}</b> 자리표시자로 나옵니다.</p>
+        <div class="two">
+          <div class="field">
+            <label for="f-name">이름 <span>(가게·브랜드·필명)</span></label>
+            <input id="f-name" type="text" placeholder="예: 하저분식" maxlength="80"/>
+          </div>
+          <div class="field">
+            <label for="f-url">사이트 주소</label>
+            <input id="f-url" type="text" placeholder="예: https://example.com" maxlength="200" inputmode="url"/>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-tagline">한 줄 소개 <span>(llms.txt 요약 · 메타 설명에 그대로 들어감)</span></label>
+          <input id="f-tagline" type="text" placeholder="예: 경북 영덕 강구면에서 아침 8시에 문을 여는 김밥·라면집. 주차 5대." maxlength="200"/>
+          <div class="count" id="desc-count">메타 설명 0/160</div>
+        </div>
+        <div class="field">
+          <label for="f-title">페이지 제목 <span>(선택 — 비우면 이름 + 한 줄 소개)</span></label>
+          <input id="f-title" type="text" placeholder="예: 하저분식 — 영덕 강구면 김밥·라면" maxlength="120"/>
+          <div class="count" id="title-count">페이지 제목 0/60</div>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="f-region">지역 <span>(시·군·구·동)</span></label>
+            <input id="f-region" type="text" placeholder="예: 경북 영덕군 강구면" maxlength="60"/>
+          </div>
+          <div class="field">
+            <label for="f-address">주소 <span>(도로명·번지·층)</span></label>
+            <input id="f-address" type="text" placeholder="예: 경북 영덕군 강구면 하저길 12, 1층" maxlength="120"/>
+          </div>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="f-phone">전화</label>
+            <input id="f-phone" type="tel" placeholder="예: 054-000-0000" maxlength="30"/>
+          </div>
+          <div class="field">
+            <label for="f-email">이메일 <span>(선택)</span></label>
+            <input id="f-email" type="email" placeholder="예: hello@example.com" maxlength="120"/>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. AI가 인용할 재료 <span style="font-weight:400;color:var(--muted)">(선택이지만, 이게 핵심입니다)</span></h2>
+        <p class="hint">AI는 광고 문구가 아니라 <b>숫자·시간·이름이 들어간 사실</b>을 인용합니다. 한 줄에 하나씩, 3~8개면 충분합니다.</p>
+        <div class="field">
+          <label for="f-facts">핵심 사실 <span>(한 줄에 하나)</span></label>
+          <textarea id="f-facts" rows="4" placeholder="영업시간 매일 08:00-20:00, 라스트오더 19:30&#10;참치김밥 3,500원 · 라면 4,000원&#10;강구항에서 차로 3분, 주차 5대&#10;4인 이상은 전화 예약"></textarea>
+        </div>
+        <div class="field">
+          <label for="f-pages">주요 페이지 <span>(한 줄에 “제목 | 주소 | 설명”)</span></label>
+          <textarea id="f-pages" rows="3" placeholder="홈 | https://example.com/ | 소개·메뉴·오시는 길&#10;메뉴와 가격 | https://example.com/menu/ | 전 메뉴 가격표&#10;오시는 길 | https://example.com/visit/ | 주차·버스"></textarea>
+        </div>
+        <div class="field">
+          <label for="f-faq">자주 묻는 질문 <span>(한 줄에 “질문 | 답”)</span></label>
+          <textarea id="f-faq" rows="3" placeholder="주차 되나요? | 가게 앞에 5대까지 무료로 주차됩니다.&#10;예약 받나요? | 4인 이상은 전화 예약을 받습니다."></textarea>
+        </div>
+        <div class="toolbar">
+          <button class="btn" type="button" id="example-btn">예시로 채우기</button>
+          <button class="btn" type="button" id="reset-btn">전부 비우기</button>
+        </div>
+        <p class="tiny">입력한 내용은 이 브라우저 밖으로 나가지 않습니다. 새로고침하면 남지 않습니다.</p>
+      </section>
+    </div>
+
+    <!-- ───────────────── 결과 ───────────────── -->
+    <aside class="result-col">
+      <section class="card" id="result-card">
+        <h2>만들어진 파일</h2>
+        <p class="statline" id="stats-line">llms.txt 0자 · 페이지 0 · FAQ 0</p>
+        <div class="tabs" role="tablist">
+          <button class="on" type="button" data-tab="llms" role="tab">llms.txt</button>
+          <button type="button" data-tab="robots" role="tab">robots.txt</button>
+          <button type="button" data-tab="jsonld" role="tab">JSON-LD</button>
+          <button type="button" data-tab="meta" role="tab">메타태그</button>
+        </div>
+        <p class="placeholders" id="ph-note"></p>
+
+        <div data-pane="llms">
+          <pre class="code" id="code-llms" aria-label="llms.txt 생성 결과"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="llms">llms.txt 복사</button>
+            <span class="tiny">코드를 누르면 전체 선택됩니다</span>
+          </div>
+          <p class="tiny">사이트 루트에 <b>llms.txt</b> 파일로 올리세요. (<b>https://내주소/llms.txt</b> 로 열려야 합니다)</p>
+        </div>
+
+        <div data-pane="robots" hidden>
+          <pre class="code" id="code-robots" aria-label="robots.txt 생성 결과"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="robots">robots.txt 복사</button>
+          </div>
+          <p class="tiny">이미 robots.txt가 있다면 통째로 바꾸지 말고, AI 봇 부분만 옮겨 붙이세요. 기존 파일을 덮어쓰면 다른 규칙이 사라질 수 있습니다.</p>
+        </div>
+
+        <div data-pane="jsonld" hidden>
+          <pre class="code" id="code-jsonld" aria-label="JSON-LD 생성 결과"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="jsonld">JSON-LD 복사</button>
+          </div>
+          <p class="tiny">홈페이지 &lt;head&gt; 안에 붙이세요. 붙인 뒤 Google <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a>와 <a href="https://validator.schema.org/" target="_blank" rel="noopener">Schema Markup Validator</a>로 한 번 확인하면 끝입니다.</p>
+        </div>
+
+        <div data-pane="meta" hidden>
+          <pre class="code" id="code-meta" aria-label="메타 태그 생성 결과"></pre>
+          <div class="copybar">
+            <button class="btn primary" type="button" data-copy="meta">메타태그 복사</button>
+          </div>
+          <p class="tiny">기존 &lt;title&gt;·&lt;meta name="description"&gt;가 있다면 그것만 지우고 이 블록으로 바꾸세요. 두 개가 남으면 검색엔진이 엉뚱한 쪽을 고를 수 있습니다.</p>
+        </div>
+
+        <div class="copybar" style="margin-top:14px">
+          <button class="btn" type="button" data-copy="all">네 파일 전체 복사</button>
+          <button class="btn" type="button" data-copy="head">&lt;head&gt; 묶음 복사</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>올리고 나서 10분 점검</h2>
+        <ol style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-soft);line-height:1.8">
+          <li><b>/llms.txt</b>와 <b>/robots.txt</b>가 브라우저에서 글자로 열리는지 확인</li>
+          <li><a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a>에 주소를 넣어 JSON-LD가 잡히는지 확인</li>
+          <li>ChatGPT·제미나이·퍼플렉시티에 같은 질문을 3번 넣어, 우리 사이트가 인용되는지 · 안 되는지 적어 두기</li>
+        </ol>
+        <p class="tiny">인용 여부는 플랫폼·시기·지역에 따라 달라지고, 이 파일들을 올린다고 보장되지 않습니다. 저도 안 되던 항목을 그대로 적어 둡니다.</p>
+      </section>
+    </aside>
+  </form>
+
+  <!-- ───────────────── 다음 단계 ───────────────── -->
+  <section class="card" style="margin-top:6px">
+    <h2>4. 형식은 맞췄고, 이제 내용입니다</h2>
+    <p class="hint">이 도구는 <b>형식</b>을 만들어 줍니다. AI가 인용하는지는 결국 페이지 안의 사실·메뉴·FAQ·리뷰가 결정합니다. 형식을 갖춘 다음에 볼 순서대로 두었습니다.</p>
+
+    <a class="cta" href="https://njoy1erun.systeme.io/ai-search-check-kr" target="_blank" rel="noopener">
+      <b>[무료] AI 검색 노출 10문항 자가진단 PDF (4쪽)</b>
+      <span>인쇄해서 매장에서 쓰는 점검표. 이름과 이메일만 넣으면 바로 내려받습니다. 결제 없음.</span>
+      <em>무료로 받기 →</em>
+    </a>
+
+    <a class="cta alt" href="https://bacoibooks.gumroad.com/l/geo-audit-kit-kr" target="_blank" rel="noopener">
+      <b>AI 검색 시대, 우리 가게 손님 찾기 — 소상공인 GEO·네이버 플레이스 셀프 진단 키트 (₩19,000)</b>
+      <span>한국어 PDF 44쪽 · 50항목 5단계 진단(100점 환산) · 항목별 수리 카드 · 엑셀 자동 채점표 · 프롬프트 30종 · 30일 실행표. 이 도구가 만드는 네 파일을 언제·어떤 문장으로 채울지가 여기 들어 있습니다.</span>
+      <em>한국어판 보기 →</em>
+    </a>
+
+    <a class="cta alt" href="https://bacoibooks.gumroad.com/l/local-geo-audit-kit" target="_blank" rel="noopener">
+      <b>The AI Search Playbook for Local Businesses — GEO Audit Kit ($14)</b>
+      <span>English edition, 41-page PDF, bilingual EN/KO scoring spreadsheet, JSON-LD and llms.txt templates. 영문 사이트·해외 고객용.</span>
+      <em>영문판 보기 →</em>
+    </a>
+
+    <a class="cta alt" href="https://bacoibooks.gumroad.com/l/ai-53-sajang-mugi" target="_blank" rel="noopener">
+      <b>《AI, 53세 사장의 무기가 되다 — 광고비 0원으로 시작한 90일》 (₩15,000)</b>
+      <span>어디서부터 손대야 할지 모르겠을 때 읽는 32쪽 전자책. 진단 키트를 쓰기 전, 무엇을 어떤 순서로 시작할지와 실패한 기록까지.</span>
+      <em>전자책 보기 →</em>
+    </a>
+
+    <a class="cta alt" href="https://github.com/BACOI-Server/zerolabel-geo-mcp" target="_blank" rel="noopener">
+      <b>개발자·파워유저용: ZeroLabel GEO MCP — 무료, API 키 없음 (GitHub, MIT)</b>
+      <span>Claude Desktop·Claude Code·Cursor에 붙이면 AI가 직접 이 일을 합니다: 가게 AI 노출 채점(geo_audit_score), JSON-LD·llms.txt 생성(generate_geo_files), 여러 AI 답변을 브랜드 편향 없이 비교(zerolabel_blind_rubric). Python 표준 라이브러리만 사용.</span>
+      <em>zerolabel-geo-mcp 보기 →</em>
+    </a>
+
+    <div class="cross">
+      <a href="../geo-scorer/">→ 10개 항목으로 100점 점수 매기기</a>
+      <a href="../ai-cost-calculator/">→ AI 구독료, 새고 있지 않나 확인하기</a>
+      <a href="../../guide/">→ 무료 가이드: AI가 가게를 인용하는 5가지 재료</a>
+      <a href="en/" hreflang="en" lang="en">→ English version</a>
+    </div>
+  </section>
+
+  <!-- ───────────────── FAQ ───────────────── -->
+  <section class="card faq" id="faq">
+    <h2>자주 묻는 질문</h2>
+    <dl>
+      <dt>llms.txt만 올리면 AI가 우리 가게를 인용하나요?</dt>
+      <dd>보장하지 않습니다. llms.txt는 표준이 아니라 <a href="https://llmstxt.org" target="_blank" rel="noopener">제안된 관행</a>이고, 읽는 AI도 일부입니다. 다만 읽는 쪽에는 가장 정리된 요약을 주는 셈이고, 만드는 데 드는 시간이 거의 없습니다. 순서는 <b>페이지 안의 사실 → JSON-LD → llms.txt</b>입니다.</dd>
+
+      <dt>이미 있는 robots.txt를 덮어써도 되나요?</dt>
+      <dd>안 됩니다. 기존 파일에 관리자 페이지 차단 같은 규칙이 들어 있으면 함께 사라질 수 있습니다. 이 도구가 만든 결과에서 <b>AI 봇 부분과 Sitemap 줄만</b> 기존 파일 끝에 붙이세요.</dd>
+
+      <dt>학습용 크롤러를 막으면 인용도 줄어드나요?</dt>
+      <dd>줄 수 있습니다. 구글 Gemini의 Google-Extended처럼 학습과 검색 grounding이 같은 설정을 쓰는 경우가 있어서, “검색용만 허용”을 고르면 그 AI의 답변 인용도 함께 줄 수 있습니다. 인용이 목적이면 기본값(모두 허용)을 권합니다.</dd>
+
+      <dt>JSON-LD 종류는 무엇을 골라야 하나요?</dt>
+      <dd>실제 업종에 가장 가까운 것을 고르세요. 음식점은 Restaurant, 카페는 CafeOrCoffeeShop, 온라인 판매만 하면 OnlineStore입니다. 애매하면 LocalBusiness 계열(ProfessionalService)이나 Organization을 쓰고, 나중에 바꾸면 됩니다.</dd>
+
+      <dt>입력한 정보는 어디로 가나요?</dt>
+      <dd>어디로도 가지 않습니다. 이 페이지에는 서버가 없고, 파일 생성은 브라우저 안에서만 일어납니다. 새로고침하면 입력값도 남지 않습니다.</dd>
+    </dl>
+  </section>
+
+  <p class="note">글쓴이 · 바코이(BACOI) — 경북 영덕에서 대게 식당을 운영하며 AI 검색 노출을 직접 측정해 기록합니다. 이 도구는 무료이며, 어떤 항목도 유료 결제를 요구하지 않습니다.</p>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 바코이 (BACOI) · <a href="../../">《기억을 맡기는 집》 작품 허브</a> · <a href="../../guide/">무료 GEO 가이드</a> · <a href="../geo-scorer/">GEO 점수 진단기</a> · <a href="../ai-cost-calculator/">AI 구독료 계산기</a> · <a href="../../llms.txt">llms.txt</a></p>
+    <p>이 도구는 형식을 만들어 줄 뿐, AI 노출·순위·매출을 보장하지 않습니다. AI 검색 결과는 플랫폼·시점·지역에 따라 달라집니다.</p>
+  </div>
+</footer>
+
+<script>
+window.__EXAMPLE = {
+  type: 'restaurant',
+  name: '하저분식',
+  tagline: '경북 영덕 강구면에서 아침 8시에 문을 여는 김밥·라면집. 가게 앞 주차 5대.',
+  title: '하저분식 — 영덕 강구면 김밥·라면',
+  url: 'https://example.com',
+  region: '경북 영덕군 강구면',
+  address: '경북 영덕군 강구면 하저길 12, 1층',
+  phone: '054-000-0000',
+  email: 'hello@example.com',
+  facts: '영업시간 매일 08:00-20:00, 라스트오더 19:30\n참치김밥 3,500원 · 라면 4,000원\n강구항에서 차로 3분, 가게 앞 주차 5대\n4인 이상은 전화 예약',
+  pages: '홈 | https://example.com/ | 소개·메뉴·오시는 길\n메뉴와 가격 | https://example.com/menu/ | 전 메뉴 가격표\n오시는 길 | https://example.com/visit/ | 주차·버스',
+  faq: '주차 되나요? | 가게 앞에 5대까지 무료로 주차됩니다.\n예약 받나요? | 4인 이상은 전화 예약을 받습니다.',
+  bots: 'all'
+};
+</script>
+<script src="gen.js"></script>
+<script src="app.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/#app",
+      "name": "AI 검색 인용 메타태그 · llms.txt 10초 생성기",
+      "alternateName": "GEO meta tag & llms.txt generator",
+      "url": "https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/",
+      "description": "사이트 이름·한 줄 소개·주소를 넣으면 llms.txt, AI 크롤러를 허용한 robots.txt, Schema.org JSON-LD, 메타태그를 브라우저 안에서 생성해 복사할 수 있게 한다. 서버 전송이 없다.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "생성엔진최적화 · 구조화 데이터",
+      "operatingSystem": "Any web browser",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ko",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "llms.txt 생성·복사 (llmstxt.org 형식)",
+        "AI 크롤러 허용 robots.txt 생성",
+        "Schema.org JSON-LD(업종 11종) + FAQPage 생성",
+        "메타태그 · Open Graph · canonical 생성",
+        "네 파일 전체 복사 / head 묶음 복사",
+        "한국어 / English"
+      ],
+      "author": { "@type": "Person", "name": "바코이 (BACOI)" },
+      "publisher": { "@type": "Organization", "name": "BACOI", "url": "https://bacoibooks.gumroad.com" },
+      "isPartOf": { "@type": "CollectionPage", "name": "무료 도구", "url": "https://bacoi-server.github.io/BACOI-Agent/tools/" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/#faq",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "llms.txt만 올리면 AI가 우리 가게를 인용하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "보장하지 않습니다. llms.txt는 표준이 아니라 제안된 관행이고 읽는 AI도 일부입니다. 다만 읽는 쪽에는 가장 정리된 요약을 주는 셈이고 만드는 시간이 거의 없습니다. 순서는 페이지 안의 사실, JSON-LD, llms.txt입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "이미 있는 robots.txt를 덮어써도 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "안 됩니다. 기존 파일에 관리자 페이지 차단 같은 규칙이 있으면 함께 사라질 수 있습니다. 생성된 결과에서 AI 봇 부분과 Sitemap 줄만 기존 파일 끝에 붙이세요." }
+        },
+        {
+          "@type": "Question",
+          "name": "학습용 크롤러를 막으면 인용도 줄어드나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "줄 수 있습니다. Google Gemini의 Google-Extended처럼 학습과 검색 grounding이 같은 설정을 쓰는 경우가 있어 검색용만 허용을 고르면 그 AI의 답변 인용도 줄 수 있습니다. 인용이 목적이면 기본값인 모두 허용을 권합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "JSON-LD 종류는 무엇을 골라야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "실제 업종에 가장 가까운 것을 고릅니다. 음식점은 Restaurant, 카페는 CafeOrCoffeeShop, 온라인 판매만 하면 OnlineStore입니다. 애매하면 ProfessionalService나 Organization을 쓰고 나중에 바꾸면 됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 정보는 어디로 가나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "어디로도 가지 않습니다. 이 페이지에는 서버가 없고 파일 생성은 브라우저 안에서만 일어납니다. 새로고침하면 입력값도 남지 않습니다." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "BACOI", "item": "https://bacoi-server.github.io/BACOI-Agent/" },
+        { "@type": "ListItem", "position": 2, "name": "무료 도구", "item": "https://bacoi-server.github.io/BACOI-Agent/tools/" },
+        { "@type": "ListItem", "position": 3, "name": "llms.txt 생성기", "item": "https://bacoi-server.github.io/BACOI-Agent/tools/llms-txt-generator/" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
